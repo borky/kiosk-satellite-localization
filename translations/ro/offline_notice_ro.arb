@@ -1,0 +1,9 @@
+{
+  "@@locale": "ro",
+  "offlineDashboard": "Tablou de bord indisponibil",
+  "offlineNetwork": "Nicio conexiune la rețea",
+  "offlinePageHelp": "Pagina nu a putut fi încărcată.",
+  "offlineNetworkHelp": "Tabloul de bord revine când revine rețeaua.",
+  "offlineLost": "Conexiunea la rețea s-a pierdut",
+  "offlineRestored": "Conexiunea la rețea a fost restabilită"
+}

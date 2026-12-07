@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "dlnaCannotDecode": "Acest dispozitiv nu poate decoda acest videoclip.",
+  "dlnaCannotRead": "Acest fișier nu a putut fi citit.",
+  "dlnaCannotPlay": "Acest conținut media nu a putut fi redat.",
+  "dlnaSeeLogs": "Consultați Jurnalele aplicației pentru detalii",
+  "dlnaLoading": "Se încarcă conținutul media",
+  "dlnaImageFailed": "Această imagine nu a putut fi afișată.",
+  "dlnaStop": "Opriți redarea"
+}

@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "launcherNoneHelp": "Niciuna încă. Alegeți aplicațiile oferite de lansator.",
+  "launcherNone": "Niciuna încă",
+  "launcherListFailed": "Aplicațiile nu au putut fi listate",
+  "launcherListError": "Aplicațiile nu au putut fi listate: {error}",
+  "launcherListingFailed": "listarea a eșuat",
+  "launcherEmpty": "Nu s-au găsit aplicații care pot fi lansate.",
+  "launcherSearchApps": "Căutați aplicații"
+}

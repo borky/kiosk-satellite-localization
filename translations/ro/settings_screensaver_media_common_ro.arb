@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "screensaverMediaTransitionNone": "Niciuna",
+  "screensaverMediaTransitionFade": "Estompare încrucișată",
+  "screensaverMediaTransitionSlide": "Glisare",
+  "screensaverMediaTransitionZoom": "Zoom",
+  "screensaverMediaTransitionKenBurns": "Ken Burns",
+  "screensaverMediaTransitionRandom": "Aleatorie",
+  "screensaverMediaFillOff": "Dezactivat",
+  "screensaverMediaFillSmart": "Inteligent",
+  "screensaverMediaFillAlways": "Întotdeauna",
+  "settingScreensaverVideoLengthTitle": "Durata videoclipului",
+  "settingScreensaverVideoLengthDescription": "Cât timp se redă fiecare videoclip înainte de următorul element.",
+  "screensaverMediaVideoLengthFull": "Tot videoclipul",
+  "screensaverMediaVideoLengthInterval": "La fel ca fotografiile",
+  "screensaverMediaVideoLength15": "Până la 15 secunde",
+  "screensaverMediaVideoLength30": "Până la 30 de secunde",
+  "screensaverMediaVideoLength60": "Până la 1 minut",
+  "screensaverMediaVideoLength120": "Până la 2 minute",
+  "screensaverMediaVideoLength300": "Până la 5 minute",
+  "settingScreensaverImageIntervalDescription": "Cât timp se afișează fiecare imagine înainte de următoarea.",
+  "settingScreensaverPhotoIntervalDescription": "Cât timp se afișează fiecare fotografie înainte de următoarea."
+}

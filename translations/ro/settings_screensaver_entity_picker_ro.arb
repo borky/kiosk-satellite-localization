@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "screensaverOverlayEntity": "Entitate",
+  "screensaverOverlayNotSet": "Nesetată",
+  "screensaverOverlayName": "Nume",
+  "screensaverOverlayNameHelp": "Lăsați gol pentru a folosi numele din Home Assistant.",
+  "screensaverOverlayValue": "Valoarea afișată",
+  "screensaverOverlayTapAction": "Acțiune la atingere",
+  "screensaverOverlayShowConfirmation": "Afișați confirmarea",
+  "screensaverOverlayShowConfirmationHelp": "Afișează un mesaj când rulează acțiunea. Erorile se afișează întotdeauna.",
+  "screensaverOverlayState": "Stare",
+  "screensaverOverlayEntityRequired": "Alegeți o entitate.",
+  "screensaverOverlaySearching": "Se caută…",
+  "screensaverOverlayUnreachable": "Nu s-a putut accesa Home Assistant",
+  "screensaverOverlayNoAnswer": "Dispozitivul nu a răspuns."
+}

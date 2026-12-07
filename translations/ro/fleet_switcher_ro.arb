@@ -1,0 +1,6 @@
+{
+  "@@locale": "ro",
+  "fleetSwitchKiosk": "Comutați chioșcul",
+  "fleetKiosksOnThisNetworkWithTheRemoteAdminOn": "Chioșcuri descoperite și membri salvați ai flotei. Alegerea unuia îi deschide administrarea la distanță aici, în aceeași pagină.",
+  "fleetNoOtherKioskFoundOnThisNetworkAKioskDetail": "Nu s-au găsit alte chioșcuri. Chioșcurile apar prin descoperirea în rețea sau prin apartenența salvată la flotă."
+}

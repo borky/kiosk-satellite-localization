@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "fleetUpdateTheFleet": "Actualizați flota",
+  "fleetUpdateTheWholeFleetToTheKioskSatelliteVersion": "Actualizați întreaga flotă la versiunea Kiosk Satellite care rulează pe chioșcul principal.",
+  "fleetKeepFollowersOnThisVersion": "Mențineți urmăritorii la această versiune",
+  "fleetAutomaticallyUpdateAllFollowersToTheKioskSatelliteVersion": "Actualizați automat toți urmăritorii la versiunea Kiosk Satellite care rulează pe chioșcul principal.",
+  "fleetNothingToUpdate": "Nimic de actualizat",
+  "fleetUpdating": "Se actualizează",
+  "fleetNamesInstalling": "{names} se instalează.",
+  "fleetSearchUpdates": "Instalați versiunea oferită fiecărui urmăritor, apoi aici."
+}

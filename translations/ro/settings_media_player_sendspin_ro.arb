@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "settingSendspinEnabledTitle": "Activarea playerului Sendspin",
+  "settingSendspinEnabledDescription": "Transformă acest dispozitiv într-un player Sendspin sincronizat. Apare în Music Assistant cu numele dispozitivului, sincronizat cu toate celelalte difuzoare Sendspin.",
+  "settingSendspinServerTitle": "Server",
+  "settingSendspinServerDescription": "Adresa serverului Sendspin, de exemplu 192.168.1.10:8927. Lăsați gol pentru a găsi automat serverul în rețea.",
+  "settingSendspinCodecTitle": "Codec audio preferat",
+  "settingSendspinCodecDescription": "FLAC este fără pierderi și ideal prin Wi-Fi sau Ethernet. Serverul face alegerea finală dintre cele oferite de acest dispozitiv.",
+  "settingSendspinSyncOffsetTitle": "Decalaj de sincronizare audio (ms)",
+  "settingSendspinSyncOffsetDescription": "O valoare negativă face ca acest dispozitiv să redea mai devreme, pentru difuzoarele care rămân în urma grupului (Bluetooth). Ajustați după ureche; se aplică imediat.",
+  "settingSendspinGroupVolumeDescription": "Cât timp acest dispozitiv redă într-un grup, glisorul de volum setează volumul întregului grup. Când este dezactivată, doar volumul acestui dispozitiv. Necesită conexiunea Music Assistant.",
+  "settingSendspinMasterVolumeTitle": "Controlul volumului dispozitivului",
+  "settingSendspinMasterVolumeDescription": "Music Assistant setează volumul pe care îl schimbă butoanele de volum, în locul volumului media. Sunetele asistentului îl urmează și ele.",
+  "mediaSendspinPage": "Player Sendspin",
+  "mediaSendspinHint": "Transformarea acestui dispozitiv într-un player Music Assistant sincronizat",
+  "mediaFlac": "FLAC (fără pierderi)",
+  "mediaOpus": "Opus (eficient)",
+  "mediaPcm": "PCM (necomprimat)"
+}

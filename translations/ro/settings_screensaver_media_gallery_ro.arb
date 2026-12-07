@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverGalleryItemsTitle": "Fotografii",
+  "settingScreensaverGalleryItemsDescription": "Fotografiile și videoclipurile prin care trece acest economizor de ecran. Alese din galeria de pe dispozitiv; o nouă alegere înlocuiește selecția.",
+  "settingScreensaverGalleryIntervalTitle": "Secunde per fotografie",
+  "settingScreensaverGalleryShuffleTitle": "Amestecare",
+  "settingScreensaverGalleryShuffleDescription": "Parcurge selecția în ordine aleatorie.",
+  "settingScreensaverGalleryTransitionTitle": "Tranziție",
+  "settingScreensaverGalleryTransitionDescription": "Cum se face trecerea de la o fotografie la următoarea.",
+  "settingScreensaverGalleryFillTitle": "Umplerea ecranului",
+  "settingScreensaverGalleryFillDescription": "„Dezactivat” păstrează fotografia întreagă între benzi negre. „Inteligent” mărește fotografiile cu formă apropiată de cea a ecranului, încadrându-le pe celelalte peste un fundal estompat. „Întotdeauna” mărește toate fotografiile, tăind ce nu încape.",
+  "settingScreensaverGalleryEdgeTapsTitle": "Atingerea marginilor pentru a schimba imaginile",
+  "settingScreensaverGalleryEdgeTapsDescription": "O atingere pe cincimea din stânga sau din dreapta a ecranului afișează imaginea anterioară sau următoare în loc să închidă.",
+  "screensaverMediaGalleryPage": "Economizorul de ecran „Galerie foto”",
+  "screensaverMediaGalleryHint": "Fotografii, durată, amestecare, tranziție",
+  "screensaverMediaLoadingPhotos": "Se încarcă fotografiile...",
+  "screensaverMediaCopying": "Se copiază fotografia {index} din {total}...",
+  "screensaverMediaCopyFailed": "Fotografiile nu au putut fi copiate",
+  "screensaverMediaSmallerSelection": "Încercați o selecție mai mică.",
+  "screensaverMediaNoPhotos": "Nicio fotografie selectată",
+  "screensaverMediaSelected": "{count} selectate",
+  "screensaverMediaPickOnDevice": "Niciuna selectată. Alegeți pe dispozitiv."
+}

@@ -1,0 +1,7 @@
+{
+  "@@locale": "ro",
+  "mediaGroupLead": "Conduce grupul",
+  "mediaGroupReadFailed": "Grupul nu a putut fi citit.",
+  "mediaGroupEmpty": "Nu există alte playere cu care să se grupeze.",
+  "mediaSpeakerSelection": "Selectarea difuzorului"
+}

@@ -1,0 +1,8 @@
+{
+  "@@locale": "ro",
+  "remoteDisableTitle": "Dezactivați gestionarea la distanță?",
+  "remoteDisableHelp": "AVERTISMENT: Nu veți mai putea accesa această pagină. Pentru a o reactiva, folosiți dispozitivul sau comutatorul „Remote management” din Home Assistant.",
+  "remoteDisableConfirm": "Dezactivați",
+  "remoteCopyHelp": "Selectați cheia și copiați-o manual.",
+  "remoteSaveSettingFailed": "Această setare nu a putut fi salvată. Încercați din nou."
+}

@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "settingDlnaEnabledTitle": "Activarea playerului DLNA",
+  "settingDlnaEnabledDescription": "Afișează imagini și redă conținut media trimis din Home Assistant sau din orice aplicație DLNA. Dispozitivul apare ca player media cu numele dispozitivului.",
+  "settingDlnaAudioBackgroundTitle": "Audio în fundal",
+  "settingDlnaAudioBackgroundDescription": "Audio trimis se redă fără a prelua ecranul.",
+  "settingDlnaPortTitle": "Portul serverului",
+  "settingDlnaPortDescription": "Portul pe care rulează playerul, completat la pornire. Schimbați-l pentru a muta playerul sau ștergeți-l pentru a-l lăsa să aleagă din nou.",
+  "settingDlnaPortPlaceholder": "Setat la pornirea playerului"
+}

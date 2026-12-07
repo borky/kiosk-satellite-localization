@@ -1,0 +1,18 @@
+{
+  "@@locale": "ro",
+  "settingHaRotationEnabledTitle": "Activarea rotației vizualizărilor tabloului de bord",
+  "settingHaRotationEnabledDescription": "Parcurge vizualizările selectate ale tabloului de bord într-o buclă continuă, afișând fiecare pentru numărul de secunde ales.",
+  "settingHaRotationSecondsTitle": "Secunde per vizualizare",
+  "settingHaRotationSecondsDescription": "Cât timp rămâne fiecare vizualizare pe ecran.",
+  "settingHaRotationPauseSecondsTitle": "Întreruperea rotației la interacțiune (secunde)",
+  "settingHaRotationPauseSecondsDescription": "Atingerea ecranului întrerupe rotația pentru acest interval, iar fiecare atingere repornește numărătoarea. Interacțiunile vocale o întrerup până se încheie. 0 continuă rotația și la atingeri.",
+  "settingHaRotationCrossfadeTitle": "Tranziție treptată între vizualizări",
+  "settingHaRotationCrossfadeDescription": "Estompează spre fundal și apoi spre următoarea vizualizare, în loc să comute instantaneu. Trecerea la un alt tablou de bord sau la o pagină externă se face în continuare instantaneu.",
+  "settingHaRotationFadeSecondsTitle": "Durata tranziției (secunde)",
+  "settingHaRotationFadeSecondsDescription": "Timpul total de estompare și apariție. Încărcarea vizualizării următoare poate adăuga timp, mai ales la prima accesare.",
+  "haRotation": "Rotația vizualizărilor tabloului de bord",
+  "haRotationHint": "Parcurgerea vizualizărilor, durata afișării, tranziție",
+  "haExternalPages": "Pagini externe",
+  "haFadeError": "Alegeți o durată a tranziției între 0,2 și 5 secunde.",
+  "haPauseRemoteHelp": "Atingerea întrerupe rotația pentru acest interval; fiecare atingere o repornește. Interacțiunile vocale o întrerup întotdeauna până se încheie. 0 continuă rotația."
+}

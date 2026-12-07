@@ -1,0 +1,7 @@
+{
+  "@@locale": "ro",
+  "kioskPinTitle": "PIN chioșc",
+  "kioskPinHint": "PIN",
+  "kioskWrongPin": "PIN greșit",
+  "kioskUnlock": "Deblocați"
+}

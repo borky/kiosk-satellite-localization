@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "settingEsphomeEnabledTitle": "Activarea ESPHome",
+  "settingEsphomeEnabledDescription": "Oferă acest chioșc către Home Assistant ca dispozitiv ESPHome: senzorii și comenzile sale ca entități native. Descoperit automat.",
+  "settingEsphomeEntitiesTitle": "Expunerea entităților chioșcului",
+  "settingEsphomeEntitiesDescription": "Oferă senzorii și comenzile acestui dispozitiv ca entități ESPHome.",
+  "settingEsphomeExcludedEntitiesTitle": "Entități excluse",
+  "settingEsphomeExcludedEntitiesDescription": "Alegeți entitățile de exclus din Home Assistant. Toate celelalte entități disponibile sunt expuse. Salvarea reconectează ESPHome.",
+  "settingEsphomeNodeNameTitle": "Numele nodului",
+  "settingEsphomeNodeNameDescription": "Numește acest chioșc în rețea, iar Home Assistant își construiește din el numele acțiunilor. Redenumirea lui redenumește acele acțiuni.",
+  "settingEsphomeNodeNamePlaceholder": "Setat la prima pornire",
+  "settingBtproxyKeyTitle": "Cheie de criptare",
+  "settingBtproxyKeyDescription": "Lipiți această cheie în Home Assistant când vă cere cheia de criptare. Generată automat la prima pornire.",
+  "settingBtproxyKeyPlaceholder": "Generată la prima pornire",
+  "settingBtproxyPortTitle": "Port API",
+  "settingBtproxyPortDescription": "Portul la care se conectează Home Assistant. Lăsați gol pentru portul standard ESPHome, 6053.",
+  "esphomeStartFailed": "Serverul ESPHome nu a putut porni: {error}",
+  "esphomeExcludedInvalid": "Alegeți o listă de ID-uri de entități."
+}

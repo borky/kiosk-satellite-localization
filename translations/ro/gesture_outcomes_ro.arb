@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "gestureHaServiceKind": "Serviciu Home Assistant",
+  "gestureHaScriptKind": "Script Home Assistant",
+  "gestureHaAutomationKind": "Automatizare Home Assistant",
+  "gestureHaEventKind": "Eveniment Home Assistant",
+  "gestureRan": "S-a rulat {value}",
+  "gestureRunFailed": "Nu s-a putut rula {value}",
+  "gestureCalled": "S-a apelat {value}",
+  "gestureCallFailed": "Nu s-a putut apela {value}",
+  "gestureTriggered": "S-a declanșat {value}",
+  "gestureTriggerFailed": "Nu s-a putut declanșa {value}",
+  "gestureFired": "S-a emis evenimentul {value}",
+  "gestureFireFailed": "Evenimentul {value} nu a putut fi emis",
+  "gestureDone": "Gata",
+  "gestureFailed": "Eșuat"
+}

@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "cameraStreamsServers": "Servere Go2RTC",
+  "cameraStreamsImportStreams": "Importați fluxurile",
+  "cameraStreamsDeleteServer": "Ștergeți serverul",
+  "cameraStreamsAddServer": "Adăugați un server Go2RTC",
+  "cameraStreamsAddServerHelp": "Conectați un server și importați-i fluxurile.",
+  "cameraStreamsEditServer": "Editați serverul",
+  "cameraStreamsName": "Nume",
+  "cameraStreamsBaseUrl": "URL de bază",
+  "cameraStreamsUsername": "Nume de utilizator (opțional)",
+  "cameraStreamsNewPassword": "Parolă nouă (lăsați gol pentru a o păstra)",
+  "cameraStreamsPassword": "Parolă (opțional)",
+  "cameraStreamsInvalidCertificate": "Permiteți certificat TLS nevalid",
+  "cameraStreamsSaveServerFailed": "Serverul nu a putut fi salvat",
+  "cameraStreamsDeleteServerHelp": "Camerele sale vor fi eliminate din toate vizualizările."
+}

@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "settingFacePreviewTitle": "Afișarea previzualizării camerei",
+  "settingFacePreviewDescription": "Afișează câteva secunde, într-un colț al ecranului, o mică imagine rotundă în timp real de la cameră când o față trezește chioșcul.",
+  "settingFacePreviewSecondsTitle": "Durata previzualizării",
+  "settingFacePreviewSecondsDescription": "Cât timp rămâne previzualizarea pe ecran.",
+  "settingFacePreviewScaleTitle": "Scalarea previzualizării",
+  "settingFacePreviewScaleDescription": "Scalează previzualizarea pentru a se potrivi mai bine cu dimensiunea ecranului.",
+  "settingFacePreviewPositionTitle": "Poziția previzualizării",
+  "settingFacePreviewPositionDescription": "În ce colț se află previzualizarea.",
+  "screensaverDetectionPreviewSection": "Previzualizarea camerei",
+  "facePreviewRecognized": "Recunoscut"
+}

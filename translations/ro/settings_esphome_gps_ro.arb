@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "settingLocationEnabledTitle": "Raportarea locației",
+  "settingLocationEnabledDescription": "Citește poziția GPS și o transmite către Home Assistant ca senzori de latitudine, longitudine, precizie, altitudine și viteză. Activarea sau dezactivarea reînregistrează dispozitivul ESPHome.",
+  "settingLocationIntervalTitle": "Interval de actualizare",
+  "settingLocationIntervalDescription": "Secunde între citirile poziției.",
+  "esphomeGps": "Senzor GPS",
+  "esphomeGpsHelp": "Expune datele senzorului GPS în Home Assistant",
+  "esphomeLocationOff": "Dezactivat.",
+  "esphomeLocationWaiting": "Se așteaptă prima poziție. O pornire la rece sub cerul liber poate dura câteva minute.",
+  "esphomeCoordinates": "Ultimele coordonate",
+  "esphomeLocationDenied": "Permisiunea pentru locație nu este acordată.",
+  "esphomeLocationAbsent": "Niciun receptor GPS.",
+  "esphomeLocationError": "GPS indisponibil: {error}",
+  "esphomeLocationUnsupported": "Indisponibil pe acest dispozitiv: nu are receptor GPS."
+}

@@ -1,0 +1,9 @@
+{
+  "@@locale": "ro",
+  "voiceFinancialOpen": "Deschidere: {value}",
+  "voiceFinancialHigh": "Maxim: {value}",
+  "voiceFinancialLow": "Minim: {value}",
+  "voiceFinancialHigh24h": "Maxim 24h: {value}",
+  "voiceFinancialLow24h": "Minim 24h: {value}",
+  "voiceFinancialMarketCap": "Cap. piață: {value}"
+}

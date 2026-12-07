@@ -1,0 +1,7 @@
+{
+  "@@locale": "ro",
+  "settingPersonSensorTitle": "Activarea senzorului de persoane",
+  "settingPersonSensorDescription": "Expune senzorul de persoane al dispozitivului în Home Assistant ca senzor de ocupare. Necesită permisiunea „Acces la jurnale” de mai jos.",
+  "cameraPersonPage": "Senzor de persoane",
+  "cameraPersonHint": "Senzor de ocupare Home Assistant bazat pe senzorul de persoane al dispozitivului"
+}

@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverWebsiteUrlTitle": "URL site web",
+  "settingScreensaverWebsiteUrlDescription": "O pagină de afișat pe tot ecranul. Trebuie să permită încorporarea.",
+  "settingScreensaverWebsiteZoomTitle": "Nivel de zoom",
+  "settingScreensaverWebsiteZoomDescription": "Scalează întreaga pagină web externă a economizorului de ecran.",
+  "settingScreensaverWebsiteDoubleTapTitle": "Închidere prin atingere dublă",
+  "settingScreensaverWebsiteDoubleTapDescription": "Atingerile simple interacționează cu site-ul web în loc să îl închidă.",
+  "screensaverWebsiteSection": "Economizorul de ecran „Site web”"
+}

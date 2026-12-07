@@ -1,0 +1,6 @@
+{
+  "@@locale": "ro",
+  "remoteLogin": "Conectați-vă",
+  "remoteInvalidPassword": "Parolă nevalidă",
+  "remoteLoginThrottled": "Prea multe încercări. Așteptați 5 minute și încercați din nou."
+}

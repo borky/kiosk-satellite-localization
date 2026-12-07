@@ -1,0 +1,21 @@
+{
+  "@@locale": "ro",
+  "voiceNoticeError": "Eroare Voice Satellite",
+  "voiceNoticeWarning": "Avertisment Voice Satellite",
+  "voiceNoticeNotice": "Notificare Voice Satellite",
+  "voiceNoticeTts": "Text în vorbire",
+  "voiceNoticeAssistPipeline": "Pipeline Assist",
+  "voiceNoticePipeline": "Pipeline-ul „{name}”",
+  "voiceNoticeMicUnavailable": "Microfonul nu este disponibil.",
+  "voiceNoticeNotConnected": "Home Assistant nu este conectat la acest chioșc.",
+  "voiceNoticeConnectionLost": "Conexiunea cu Home Assistant s-a pierdut. Se reconectează automat.",
+  "voiceNoticePlayback": "Sunetul nu a putut fi redat pe dispozitiv.",
+  "voiceNoticeWatchdog": "Niciun răspuns de la Home Assistant după ce ați terminat de vorbit. Pipeline-ul s-ar putea să fie blocat.",
+  "voiceNoticeRefused": "Home Assistant nu a putut porni asistentul.",
+  "voiceNoticeUnexpected": "A apărut o eroare neașteptată în pipeline.",
+  "voiceNoticeMicBlocked": "Accesul la microfon este blocat. Permiteți-l pentru Kiosk Satellite în setările Android.",
+  "voiceNoticeMicDeclined": "Accesul la microfon a fost refuzat, așa că cuvântul de activare nu poate fi auzit.",
+  "voiceNoticeMicLost": "Microfonul a încetat să funcționeze.",
+  "voiceNoticeModels": "Modelele cuvântului de activare nu au putut fi încărcate.",
+  "voiceNoticeCrashed": "Detectorul cuvântului de activare s-a blocat în mod repetat pe acest dispozitiv, așa că a fost oprit."
+}

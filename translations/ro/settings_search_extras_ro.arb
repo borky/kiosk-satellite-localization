@@ -1,0 +1,21 @@
+{
+  "@@locale": "ro",
+  "searchInstallApk": "Încărcarea unui APK Kiosk Satellite prin administrarea la distanță și instalarea lui.",
+  "searchPermissionsHelp": "Toate permisiunile Android pe care le poate folosi aplicația, cu starea lor: microfon, cameră, notificări, baterie nerestricționată, afișare peste alte aplicații, modificarea setărilor de sistem, protecția interfeței de sistem, administrator de dispozitiv, acces la toate fișierele, acces la datele de utilizare și locație.",
+  "searchServiceStatus": "Starea serviciului",
+  "searchServiceHelp": "Dacă serviciul Kiosk Satellite rulează și ce menține în funcțiune.",
+  "searchServicePermissions": "Permisiunile de care are nevoie serviciul Kiosk Satellite.",
+  "searchIntercomKiosks": "Chioșcurile cunoscute și dacă fiecare poate prelua un apel.",
+  "searchHaValidate": "Verifică URL-ul și tokenul cu Home Assistant.",
+  "searchHaProxy": "Servește un Home Assistant pe http simplu printr-un proxy securizat din interiorul aplicației.",
+  "searchHaDashboard": "Alegerea tabloului de bord și a vizualizării afișate de chioșc.",
+  "searchKioskPermissions": "Permisiunile de care depind protecțiile chioșcului și de blocare.",
+  "searchHomeStatus": "Starea ecranului principal",
+  "searchHomeHelp": "Dacă Kiosk Satellite este ecranul principal al dispozitivului și unde să finalizați setarea lui ca implicit.",
+  "searchMasterVolume": "Volumul dispozitivului, față de care se scalează glisoarele „Media” și „Asistent”.",
+  "searchSmallClock": "Un widget ceas într-un colț al economizorului de ecran.",
+  "searchBattery": "Un widget baterie într-un colț al economizorului de ecran: încărcarea acestui dispozitiv.",
+  "searchWeatherForecast": "Un widget de prognoză într-un colț al economizorului de ecran: zilele următoare, cu maximele și minimele lor.",
+  "searchPersonPermission": "Permisiunea „Acces la jurnale” de care are nevoie senzorul de persoane al dispozitivului.",
+  "searchSonosSpeakers": "Difuzoarele Sonos cunoscute de acest dispozitiv, o căutare în rețea și un câmp pentru adresă."
+}

@@ -1,0 +1,7 @@
+{
+  "@@locale": "ro",
+  "pluginCloseWindow": "Închideți {name}",
+  "pluginScanTitle": "Scanați un cod",
+  "pluginScanHelp": "Țineți codul în interiorul cadrului.",
+  "pluginScanSource": "Solicitat de {name}"
+}

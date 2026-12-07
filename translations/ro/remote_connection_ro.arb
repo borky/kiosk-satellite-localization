@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "remoteReconnecting": "Se reconectează…",
+  "remoteConnectionLost": "Conexiunea cu {name} s-a pierdut. Această pagină se reia singură când revine.",
+  "remoteConnectionLostUnnamed": "Conexiunea cu chioșcul s-a pierdut. Această pagină se reia singură când revine.",
+  "remoteReloadPage": "Reîncărcați pagina",
+  "remoteUpdated": "Kiosk Satellite a fost actualizat",
+  "remoteUpdatedHelp": "Dispozitivul rulează acum versiunea {version}{build}. Această pagină aparține versiunii anterioare și se va reîncărca în {seconds} s.",
+  "remoteBuild": " (build {build})",
+  "remoteReloadNow": "Reîncărcați acum"
+}

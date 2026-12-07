@@ -1,0 +1,18 @@
+{
+  "@@locale": "ro",
+  "mediaPickPlayer": "Alegeți un player",
+  "mediaMaPlayer": "Player Music Assistant",
+  "mediaHaPlayer": "Player media Home Assistant",
+  "mediaSonosRoom": "Încăpere Sonos",
+  "mediaSearchPlayers": "Căutați playere",
+  "mediaOffline": "Offline",
+  "mediaOfflineName": "{name} (offline)",
+  "mediaSetUpMa": "Configurați Music Assistant pentru a-i lista playerele.",
+  "mediaSetUpHa": "Conectați Home Assistant pentru a-i lista playerele media.",
+  "mediaSetUpSonos": "Încă nu sunt cunoscute difuzoare Sonos. Găsiți sau adăugați unul în pagina Sonos.",
+  "mediaHaFailed": "Home Assistant nu a răspuns: {error}",
+  "mediaSaveFailed": "Playerul nu a putut fi salvat.",
+  "mediaSelectFailed": "Playerul nu a putut fi selectat",
+  "mediaNotificationAccessRemote": "Fără aceasta, Android nu listează nicio sesiune media, așa că „Redare în curs” nu poate urmări aplicațiile care redau pe acest dispozitiv. Ecranul de acordare apare pe tabletă.",
+  "mediaLocalMediaSession": "Sesiune media locală"
+}

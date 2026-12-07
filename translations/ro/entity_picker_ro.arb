@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "entityPickerNoArea": "Fără zonă",
+  "entityPickerAll": "Toate",
+  "entityPickerChoose": "Alegeți o entitate",
+  "entityPickerNoMatch": "Nimic nu corespunde",
+  "entityPickerOfflineHelp": "Entitățile se încarcă după ce conexiunea revine.",
+  "entityPickerMissing": "Această entitate nu mai există în Home Assistant. Alegeți alta.",
+  "entityPickerOrderHint": "Trageți sau folosiți săgețile pentru a schimba ordinea.",
+  "entityPickerFull": "Eliminați una pentru a adăuga alta.",
+  "entityPickerAdd": "Adăugați entități",
+  "entityPickerShowing": "Se afișează {count} din {max}"
+}

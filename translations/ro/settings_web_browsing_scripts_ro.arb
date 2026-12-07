@@ -1,0 +1,9 @@
+{
+  "@@locale": "ro",
+  "settingBrowserInjectJsTitle": "Injectarea JavaScript în tabloul de bord HA",
+  "settingBrowserInjectJsDescription": "Rulează acest cod JavaScript după fiecare încărcare a paginii tabloului de bord. Util pentru a ascunde elemente care distrag atenția sau pentru a ajusta un tablou de bord pe care nu îl controlați.",
+  "settingBrowserInjectJsExternalTitle": "Injectarea JavaScript în paginile externe",
+  "settingBrowserInjectJsExternalDescription": "Rulează acest cod JavaScript după încărcarea fiecărei pagini externe: paginile deschise dintr-un link al tabloului de bord, paginile din rotația tabloului de bord și economizorul de ecran „Site web”. Pagina Music Assistant nu este afectată.",
+  "browserInjectJsPlaceholder": "// Exemplu: ascundeți un element care distrage atenția\ndocument.querySelector('#banner').style.display = 'none';",
+  "browserInjectJsExternalPlaceholder": "// Exemplu: măriți un site care ignoră nivelul de zoom al tabloului de bord\ndocument.documentElement.style.zoom = '1.25';"
+}

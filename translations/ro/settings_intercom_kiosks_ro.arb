@@ -1,0 +1,15 @@
+{
+  "@@locale": "ro",
+  "intercomKiosks": "Chioșcuri",
+  "intercomRosterHelp": "Chioșcuri descoperite și membri salvați ai flotei. Un chioșc este pregătit când este accesibil, are interfonul activat, aceeași cheie și aceleași setări de criptare.",
+  "intercomNoOther": "Nu s-au găsit alte chioșcuri",
+  "intercomRosterDeviceHelp": "Chioșcurile cu „Gestionare la distanță” și „Găsirea altor chioșcuri” activate apar aici.",
+  "intercomNoneHeard": "Nu s-au găsit chioșcuri",
+  "intercomRosterRemoteHelp": "Chioșcurile apar prin descoperirea în rețea sau prin apartenența salvată la flotă. „Gestionare la distanță” și „Găsirea altor chioșcuri” trebuie să fie activate.",
+  "intercomReady": "Pregătit",
+  "intercomOff": "Interfon dezactivat",
+  "intercomDifferentKey": "Cheie diferită",
+  "intercomUnreachable": "Inaccesibil",
+  "intercomOffline": "Offline",
+  "intercomChecking": "Se verifică…"
+}

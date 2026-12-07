@@ -1,0 +1,15 @@
+{
+  "@@locale": "ro",
+  "settingMotionSensorTitle": "Senzor de mișcare",
+  "settingMotionSensorDescription": "Expune mișcarea ca senzor Home Assistant. AVERTISMENT: Menține camera pornită permanent, chiar și cu ecranul oprit.",
+  "settingMotionSensorOffDelayTitle": "Liber după",
+  "settingMotionSensorOffDelayDescription": "Secunde fără mișcare înainte ca senzorul să indice liber.",
+  "settingMotionFpsTitle": "Rata de cadre pentru mișcare",
+  "settingMotionFpsDescription": "Cadre pe secundă în care camera verifică mișcarea. O valoare mai mică solicită mai puțin procesorul; 2 este suficient pentru a observa pe cineva care se apropie.",
+  "settingMotionStartDelayTitle": "Întârziere la pornire",
+  "settingMotionStartDelayDescription": "Ignoră mișcarea pentru acest interval după pornirea camerei, pentru dispozitivele a căror cameră se mișcă fizic la deschidere.",
+  "settingMotionSensitivityTitle": "Sensibilitatea la mișcare",
+  "settingMotionSensitivityDescription": "O valoare mai mare reacționează la mișcări mai mici. 1 necesită o schimbare mare în tot cadrul; 100 reacționează la cea mai mică mișcare.",
+  "cameraMotionPage": "Senzor de mișcare",
+  "cameraMotionHint": "Senzorul de mișcare Home Assistant și setările comune de detectare"
+}

@@ -1,0 +1,9 @@
+{
+  "@@locale": "ro",
+  "pluginShizuku13OrLaterIsRequiredTapForSetup": "Este necesar Shizuku 13 sau mai nou. Atingeți pentru instrucțiuni de configurare.",
+  "pluginStartShizukuOnThisDeviceTapForSetupInstructions": "Porniți Shizuku pe acest dispozitiv. Atingeți pentru instrucțiuni de configurare.",
+  "pluginShizukuGrantsKioskSatelliteShellOrRootAccessInstalled": "Shizuku acordă Kiosk Satellite acces shell sau root. Pluginurile instalate rulează în interiorul KS, așa că acordați accesul doar dacă aveți încredere în ele.",
+  "pluginSetUp": "Configurați",
+  "pluginGrantAccess": "Acordați acces",
+  "pluginApproveThePermissionRequestOnTheKiosk": "Aprobați cererea de permisiune pe chioșc."
+}

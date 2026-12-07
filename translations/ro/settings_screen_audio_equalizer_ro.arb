@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "settingEqualizerEnabledTitle": "Activarea egalizatorului",
+  "settingEqualizerEnabledDescription": "Modelează sunetul muzicii, al asistentului, al sunetelor de avertizare și al interfonului. Sunetele video și cele ale tabloului de bord nu sunt egalizate.",
+  "settingEqualizerBand1Title": "100 Hz",
+  "settingEqualizerBand1Description": "Bași. Difuzoarele mici distorsionează repede cu o amplificare aici.",
+  "settingEqualizerBand2Title": "300 Hz",
+  "settingEqualizerBand2Description": "Medii joase. O atenuare elimină un sunet înfundat sau bubuitor.",
+  "settingEqualizerBand3Title": "1 kHz",
+  "settingEqualizerBand3Description": "Medii, unde se află cea mai mare parte a vocii.",
+  "settingEqualizerBand4Title": "3 kHz",
+  "settingEqualizerBand4Description": "Medii înalte. O amplificare face vorbirea mai clară.",
+  "settingEqualizerBand5Title": "10 kHz",
+  "settingEqualizerBand5Description": "Înalte.",
+  "settingEqualizerPreampTitle": "Preamplificare automată",
+  "settingEqualizerPreampDescription": "Reduce nivelul cu cea mai mare amplificare, astfel încât difuzorul să nu distorsioneze și anularea ecoului să funcționeze în continuare.",
+  "screenAudioEqualizer": "Egalizator",
+  "screenAudioEqualizerHint": "Bași, medii, înalte, preamplificare"
+}

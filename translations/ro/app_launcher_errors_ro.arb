@@ -1,0 +1,5 @@
+{
+  "@@locale": "ro",
+  "launcherErrorAndroidOnly": "listarea aplicațiilor este disponibilă doar pe Android",
+  "launcherErrorListDetail": "aplicațiile nu au putut fi listate: {error}"
+}

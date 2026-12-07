@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "aboutApp": "Aplicație",
+  "aboutVersion": "Versiunea aplicației",
+  "aboutBuild": "Build",
+  "aboutPackage": "Pachet",
+  "aboutAttribution": "Atribuire",
+  "aboutAuthor": "Autor",
+  "aboutWebsite": "Site web",
+  "aboutSourceCode": "Cod sursă",
+  "aboutLicense": "Licență",
+  "aboutLicenseSummary": "Kiosk Satellite este gratuit pentru uz personal, necomercial. Este licențiat sub CC BY-NC-ND 4.0: îl puteți folosi și distribui, dar utilizarea comercială a aplicației și redistribuirea versiunilor modificate ale aplicației nu sunt permise. Pluginurile independente au o permisiune suplimentară conform PLUGIN-EXCEPTION.md."
+}

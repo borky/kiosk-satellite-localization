@@ -1,0 +1,21 @@
+{
+  "@@locale": "ro",
+  "kioskBackClose": "Apăsați din nou pe Înapoi pentru a închide aplicația",
+  "kioskBackAgain": "Apăsați din nou pe Înapoi pentru a reveni",
+  "kioskHoldOn": "Modul de menținere activat",
+  "kioskHoldOff": "Modul de menținere dezactivat",
+  "kioskHoldNotice": "Vizualizarea curentă rămâne până când dezactivați modul de menținere.",
+  "kioskDownloadComplete": "Descărcare finalizată",
+  "kioskDownloadFailed": "Descărcarea a eșuat",
+  "kioskDownload": "Descărcați",
+  "kioskDownloading": "Se descarcă",
+  "kioskOpen": "Deschideți",
+  "kioskTip": "Sfat",
+  "kioskMenuHint": "Glisați de la marginea din stânga pentru a deschide meniul.",
+  "kioskUnknownLink": "Link de chioșc necunoscut",
+  "kioskOpenAppFailed": "Aplicația nu a putut fi deschisă",
+  "kioskWebViewMissing": "Android System WebView nu este instalat",
+  "kioskWebViewMissingHelp": "Acest dispozitiv nu are un furnizor WebView, așa că Home Assistant nu poate fi afișat. Instalați Android System WebView sau Chrome, apoi reporniți Kiosk Satellite.",
+  "kioskDuraSpeedBlocking": "DuraSpeed blochează tabloul de bord",
+  "kioskDuraSpeedBlockingHelp": "DuraSpeed de pe această tabletă împiedică pornirea motorului de randare al tabloului de bord, iar unele tablete nu oferă o pagină de setări pentru el. Dezactivați-l o singură dată prin adb, apoi reporniți Kiosk Satellite:"
+}

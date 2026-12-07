@@ -1,0 +1,6 @@
+{
+  "@@locale": "ro",
+  "setupServiceHelp": "Menține aplicația în funcțiune cât timp ecranul este oprit sau altă aplicație este în față, astfel încât conexiunea Home Assistant și alte funcții, precum detectarea mișcării și proxy-ul Bluetooth, să rămână active. Permisiunile de mai jos sunt opționale, dar recomandate: fiecare o ajută să supraviețuiască cu ecranul oprit.",
+  "setupBatteryMissing": "Android poate întrerupe aplicația când ecranul este oprit, pierzând conexiunea Home Assistant odată cu ea.",
+  "setupOverlayMissing": "Fără aceasta, serviciul nu poate relansa chioșcul după o blocare."
+}

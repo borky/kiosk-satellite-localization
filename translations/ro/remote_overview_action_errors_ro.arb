@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "deviceScreenOffPermission": "Oprirea ecranului necesită o permisiune unică. Tableta afișează acum ecranul de acordare „administrator de dispozitiv”. Aprobați acolo, apoi încercați din nou.",
+  "deviceAdminInactive": "Permisiunea de administrator de dispozitiv nu este activă.",
+  "deviceRestartOverlay": "Repornirea necesită permisiunea „Afișare peste alte aplicații”, altfel aplicația nu se poate readuce singură. Ecranul de acordare se deschide pe dispozitiv; permiteți acolo și reîncercați.",
+  "deviceRebootPermission": "Repornirea dispozitivului necesită ca Kiosk Satellite să fie configurat ca proprietar al dispozitivului (device owner) sau o conexiune Shizuku acordată.",
+  "deviceRestartAndroidOnly": "Repornirea este disponibilă doar pe Android.",
+  "deviceRestartShizukuRefused": "Shizuku a refuzat repornirea",
+  "deviceRestartFailed": "Repornirea a eșuat: {error}"
+}

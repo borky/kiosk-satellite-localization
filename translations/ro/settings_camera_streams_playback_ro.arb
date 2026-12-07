@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "settingCameraAllowH265Title": "Permiterea fluxurilor H.265",
+  "settingCameraAllowH265Description": "Redă fluxurile H.265 ale camerelor așa cum sunt. Un dispozitiv care nu poate decoda H.265 afișează în schimb o imagine goală.",
+  "settingCameraPreferHlsTitle": "Preferarea HLS în locul WebRTC",
+  "settingCameraPreferHlsGo2RtcDescription": "Transmiteți camerele Go2RTC și Home Assistant mai întâi prin HLS, pentru dispozitivele care nu pot reda WebRTC. Adaugă câteva secunde de întârziere.",
+  "settingCameraSnapshotWhileConnectingTitle": "Afișarea unei capturi în timpul conectării",
+  "settingCameraSnapshotWhileConnectingDescription": "Afișează o imagine statică până pornește fluxul live.",
+  "settingCameraSingleAudioTitle": "Sunet pentru o singură cameră",
+  "settingCameraSingleAudioDescription": "Redă sunetul camerei când pe ecran este o singură cameră. Grilele cu mai multe camere rămân fără sunet.",
+  "settingCameraPinchZoomTitle": "Zoom prin ciupire pentru o singură cameră",
+  "settingCameraPinchZoomDescription": "Imaginea se mărește cu două degete când pe ecran este o singură cameră. Trageți pentru a vă deplasa, atingeți de două ori pentru a reseta.",
+  "settingCameraAutoDismissSecondsTitle": "Închidere automată după",
+  "settingCameraAutoDismissCompassDescription": "Închide o vizualizare de camere deschisă după acest interval. 0 o lasă deschisă. Economizorul de ecran cu camere nu este afectat. În aspectul Compass se aplică în schimb „Revenire în centru”.",
+  "cameraStreamsPlayback": "Redare",
+  "cameraStreamsOff": "Dezactivat",
+  "cameraStreamsSeconds": "{seconds} s",
+  "cameraStreamsGridHelp": "Grilele cu mai multe camere sunt doar video. Pentru dispozitivele cu putere redusă, folosiți în vizualizări fluxuri Go2RTC cu rezoluție mai mică și, opțional, setați un flux separat pentru ecran complet."
+}

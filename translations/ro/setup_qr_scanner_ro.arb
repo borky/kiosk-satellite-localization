@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "setupQrFlipCamera": "Comutați camera",
+  "setupQrCameraFailed": "Camera nu a putut porni.",
+  "setupQrTitle": "Scanați codul QR al tokenului",
+  "setupQrHelp": "Apare lângă un token nou creat în profilul dumneavoastră Home Assistant.",
+  "setupQrFlashOff": "Opriți lanterna",
+  "setupQrFlashOn": "Porniți lanterna",
+  "setupQrScreenLightOff": "Opriți lumina ecranului",
+  "setupQrScreenLightOn": "Porniți lumina ecranului"
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "kioskForeground": "Kiosk Satellite se poate readuce în prim-plan.",
+  "kioskOverlayMissing": "Fără aceasta, chioșcul nu se poate readuce singur, iar scutul de blocare acoperă doar aplicația.",
+  "kioskGuardHeld": "Panoul de notificări și aplicațiile recente se închid singure cât timp ecranul este protejat.",
+  "kioskGuardMissing": "Fără aceasta, panoul de notificări și aplicațiile recente rămân accesibile. Activați Kiosk Satellite în Accesibilitate.",
+  "kioskOverlayRemote": "Fără aceasta, chioșcul nu se poate readuce singur. Ecranul de acordare apare pe tabletă.",
+  "kioskGuardRemote": "Fără aceasta, panoul de notificări și aplicațiile recente rămân accesibile. Activați Kiosk Satellite în Accesibilitate pe tabletă.",
+  "kioskGrantDevice": "Acordați pe dispozitiv",
+  "kioskOpenSettingsDevice": "Deschideți setările pe dispozitiv"
+}

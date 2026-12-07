@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "setupNotBackup": "Nu este un fișier de copie de rezervă",
+  "setupInvalidBackupHelp": "Fișierul nu este un JSON valid. Exportați o configurație din Setări pe un Kiosk Satellite configurat sau din administrarea sa la distanță.",
+  "setupWrongBackupKind": "Exportați o configurație din fila „Setări” a unui Kiosk Satellite configurat.",
+  "setupImportFailedHelp": "Fișierul nu a putut fi aplicat.",
+  "setupBackupNoDashboard": "Copia de rezervă nu are tablou de bord",
+  "setupBackupNoDashboardHelp": "Setările au fost aplicate, dar această copie de rezervă a fost făcută înainte de configurarea dispozitivului său, așa că nu există niciun tablou de bord de afișat. Continuați asistentul pentru a alege unul.",
+  "setupImporting": "Se importă…",
+  "setupRemoteRestoreHelp": "Importați o configurație exportată din Kiosk Satellite și omiteți restul acestui asistent.",
+  "setupFinishOnDevice": "Finalizați pe dispozitiv",
+  "setupFinishOnDeviceHelp": "Configurația a fost importată. Răspundeți la solicitările de permisiune de pe ecranul tabletei; această pagină continuă automat când se încarcă tabloul de bord.",
+  "setupBackupObject": "Copia de rezervă trebuie să conțină un obiect JSON.",
+  "setupBackupKind": "Acesta nu este un fișier de configurație Kiosk Satellite.",
+  "setupBackupSettings": "Copia de rezervă nu conține setări."
+}

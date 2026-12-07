@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "setupPermissionLead": "Android va cere aceste permisiuni. Totul este solicitat de la început, astfel încât chioșcul să nu vă mai întrerupă ulterior.",
+  "setupRemotePermissionLead": "Android le cere pe tableta propriu-zisă. Mergeți la ea și acceptați solicitările, apoi finalizați aici.",
+  "setupMicrophoneHelp": "Voice Satellite și interfonul au nevoie de acces la microfon",
+  "setupNotificationListening": "Permite notificarea permanentă a serviciului Kiosk Satellite, care arată ce menține în funcțiune și când ascultă chioșcul.",
+  "setupBatteryService": "Permite serviciului Kiosk Satellite să ruleze în fundal fără a fi întrerupt sau oprit.",
+  "setupOverlayBoot": "Permite ca Kiosk Satellite să revină după o blocare și să pornească la pornirea dispozitivului.",
+  "setupOverlayCrash": "Permite ca Kiosk Satellite să revină pe ecran după o blocare.",
+  "setupBrightnessHelp": "Permite ca Kiosk Satellite să seteze luminozitatea reală a ecranului (modificarea setărilor de sistem).",
+  "setupScreenControl": "Controlul ecranului",
+  "setupScreenControlHelp": "Permite ca Kiosk Satellite să oprească ecranul la cerere (administrator de dispozitiv).",
+  "setupGrantPermissions": "Acordați permisiunile pe dispozitiv",
+  "setupRequestingPermissions": "Se solicită pe dispozitiv…",
+  "setupPermissionsRequested": "Permisiuni solicitate pe dispozitiv"
+}

@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "overviewNoScreenshot": "Nicio captură de ecran",
+  "overviewStill": "Static",
+  "overviewLive": "Live",
+  "overviewFullSize": "Dimensiune completă",
+  "overviewLiveInterval": "Live, la fiecare 5 secunde",
+  "overviewTaken": "Realizată {age}",
+  "overviewCameraViewNamed": "Vizualizare camere: {name}",
+  "overviewCameraView": "Vizualizare camere",
+  "overviewScreenOffState": "Ecranul este oprit"
+}

@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "settingAnalyticsBasicTitle": "Analize de bază",
+  "settingAnalyticsBasicDescription": "Informații despre dispozitiv, cum ar fi modelul, versiunea Android, versiunea aplicației, dimensiunea ecranului și limba.",
+  "settingAnalyticsUsageTitle": "Utilizare",
+  "settingAnalyticsUsageDescription": "Detalii despre ce folosiți în Kiosk Satellite.",
+  "settingAnalyticsDiagnosticsTitle": "Diagnosticare",
+  "settingAnalyticsDiagnosticsDescription": "Trimite rapoarte de blocare când apar erori neașteptate.",
+  "deviceAnalyticsPage": "Analize Kiosk Satellite",
+  "deviceAnalyticsIntro": "Trimiteți informații anonimizate din instalarea dumneavoastră pentru a ajuta la îmbunătățirea Kiosk Satellite și pentru a stabili ce dispozitive și funcții primesc atenție.",
+  "deviceAnalyticsLearn": "Aflați cum prelucrăm datele dumneavoastră",
+  "deviceAnalyticsLearnHelp": "Ce trimite „Analize Kiosk Satellite” și ce nu trimite niciodată."
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "cameraNoCamera": "Nicio cameră detectată",
+  "cameraNoCameraHelp": "Acest dispozitiv nu raportează nicio cameră utilizabilă.",
+  "cameraCameraPermission": "Lipsește permisiunea pentru cameră",
+  "cameraCameraPermissionHelp": "Fără ea, camera nu poate fi folosită. Dialogul de acordare apare pe ecranul tabletei.",
+  "cameraGrantOnDevice": "Acordați pe dispozitiv",
+  "cameraCameraBlocked": "Blocată. Android nu va mai întreba, așa că permiteți-o în setările aplicației.",
+  "cameraCameraNeeded": "Fără aceasta, camera nu poate fi folosită.",
+  "cameraAppSettings": "Setările aplicației"
+}

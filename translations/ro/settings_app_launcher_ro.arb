@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "settingLauncherEnabledTitle": "Activarea lansatorului de aplicații",
+  "settingLauncherEnabledDescription": "Deschide din chioșc un set ales de aplicații instalate.",
+  "settingLauncherAppsDescription": "Aplicațiile oferite de lansator.",
+  "settingLauncherAutoReturnTitle": "Revenire automată",
+  "settingLauncherAutoReturnDescription": "Revine la chioșc după ce cealaltă aplicație nu a mai fost atinsă o vreme.",
+  "settingLauncherAutoReturnSecondsTitle": "Revenire după (secunde)",
+  "settingLauncherAutoReturnSecondsDescription": "Timpul fără atingere în cealaltă aplicație înainte ca chioșcul să revină.",
+  "settingLauncherAutoReturnHoldTitle": "Așteptare în timpul redărilor și apelurilor",
+  "settingLauncherAutoReturnHoldDescription": "Nu revine în timpul redării video, a muzicii sau a apelurilor."
+}

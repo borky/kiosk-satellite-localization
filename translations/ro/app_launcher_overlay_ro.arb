@@ -1,0 +1,5 @@
+{
+  "@@locale": "ro",
+  "launcherOpenFailed": "Nu s-a putut deschide {name}",
+  "launcherUninstalled": "Este posibil să fi fost dezinstalată."
+}

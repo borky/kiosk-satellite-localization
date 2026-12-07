@@ -1,0 +1,21 @@
+{
+  "@@locale": "ro",
+  "settingIntercomAnswerModeTitle": "Mod de răspuns",
+  "settingIntercomAnswerModeDescription": "„Sună” întreabă pe ecran. „Răspuns automat” deschide apelul după un semnal sonor.",
+  "settingIntercomRingSecondsTitle": "Sună timp de",
+  "settingIntercomRingSecondsDescription": "Cât timp sună un apel înainte de a fi considerat nepreluat.",
+  "settingIntercomRingSoundTitle": "Sunet de apel",
+  "settingIntercomRingSoundVolumeDescription": "Se redă la volumul apelului.",
+  "settingIntercomRingVolumeTitle": "Volumul apelului",
+  "settingIntercomRingVolumeDescription": "Cât de tare sună un apel, separat de volumul media.",
+  "settingIntercomAcceptAnnouncementsTitle": "Acceptarea anunțurilor",
+  "settingIntercomAcceptAnnouncementsDescription": "Redă „Anunț către toate” de la celelalte chioșcuri.",
+  "intercomOptionAnswerRing": "Sună",
+  "intercomOptionAnswerAuto": "Răspuns automat",
+  "intercomOptionAnswerDnd": "Nu deranjați",
+  "intercomOptionAnswer15": "15 secunde",
+  "intercomOptionAnswer30": "30 de secunde",
+  "intercomOptionAnswer45": "45 de secunde",
+  "intercomOptionAnswer60": "60 de secunde",
+  "intercomAnswerSection": "Răspuns"
+}

@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "settingHaThemeTitle": "Temă",
+  "settingHaThemeDescription": "Luminoasă sau întunecată pentru tabloul de bord Home Assistant, setată și din entitatea „Theme” din Home Assistant. „Automat” urmează setările de mai jos.",
+  "settingThemeMatchAppTitle": "Sincronizarea temelor Home Assistant cu Kiosk Satellite",
+  "settingThemeMatchAppDescription": "Potrivește automat tema Home Assistant cu interfața Kiosk Satellite.",
+  "settingThemeAutoTitle": "Potrivirea temei cu ora din zi",
+  "settingThemeAutoDescription": "Comută Home Assistant între luminos și întunecat după un program. Păstrează tema selectată, schimbând doar varianta sa luminoasă/întunecată.",
+  "settingThemeDarkAtTitle": "Tema întunecată la",
+  "settingThemeDarkAtDescription": "Ora locală la care se trece la tema întunecată.",
+  "settingThemeLightAtTitle": "Tema luminoasă la",
+  "settingThemeLightAtDescription": "Ora locală la care se revine la tema luminoasă.",
+  "settingThemeAutoAppTitle": "Comutarea temei aplicației",
+  "settingThemeAutoAppDescription": "Schimbă și tema proprie a Kiosk Satellite (meniu, setări) odată cu schimbarea programată din Home Assistant.",
+  "haThemeHint": "Potrivirea cu aplicația sau comutarea între întunecat și luminos după un program",
+  "haThemeAuto": "Automat"
+}

@@ -1,0 +1,20 @@
+{
+  "@@locale": "ro",
+  "gestureTester": "Tester de gesturi cu mâna",
+  "gestureOpenTester": "Deschideți testerul",
+  "gestureCameraFirst": "Activați mai întâi camera în setările „Cameră”.",
+  "gestureTesterHelp": "Urmăriți ce degete citește camera, ca să învățați cum să țineți mâna.",
+  "gestureHandHelp": "Ridicați mâna la înălțimea umărului, cu palma spre cameră și degetele depărtate. Îndoiți complet un deget pentru a-l scoate din numărătoare. Pentru a arăta patru, strângeți degetul mare peste palmă: degetul mare contează doar la palma deschisă.",
+  "gestureTesterPaused": "Gesturile nu se declanșează cât timp testerul este deschis.",
+  "gestureShowHand": "Arătați o mână camerei.",
+  "gestureTesterTrigger": "Declanșează: {action}",
+  "gestureNoCount": "Niciun gest nu folosește acest număr.",
+  "gestureNoHand": "Nicio mână în cadru",
+  "gestureReadingHand": "Se citește mâna",
+  "gestureNoFingers": "Niciun deget ridicat",
+  "gestureHandsCount": "{count} mâini în cadru, se citește cea mai mare.",
+  "gestureTesterSearch": "O privire în timp real asupra degetelor citite de cameră.",
+  "gestureHoldConfirmed": "Menținere confirmată",
+  "gestureHoldProgress": "Progresul menținerii: {progress}",
+  "gestureTesterHoldDuration": "Durata menținerii: {duration}"
+}

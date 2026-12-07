@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "screensaverNoPhotos": "Nicio fotografie selectată. Alegeți câteva în Setări.",
+  "screensaverNoFolder": "Niciun dosar selectat. Alegeți unul în Setări.",
+  "screensaverFolderEmpty": "Nicio fotografie sau videoclip în {folder}",
+  "screensaverFolderUnreadable": "Nu s-a putut citi {folder}. Este acordată permisiunea pentru conținut media?",
+  "screensaverReadPhotosFailed": "Fotografiile nu au putut fi citite.",
+  "screensaverImmichNotReady": "Immich nu este conectat. Validați-l în Setări.",
+  "screensaverNoMediaMatch": "Niciun conținut media nu corespunde sursei și filtrelor.",
+  "screensaverNoMediaSource": "Niciun conținut media în sursa selectată.",
+  "screensaverImmichUnreachable": "Serverul Immich nu a putut fi accesat.",
+  "screensaverRetryNotice": "{error} Se reîncearcă automat.",
+  "screensaverVideosTooLarge": "Toate videoclipurile din acest playlist sunt prea mari pentru a fi redate pe acest dispozitiv.",
+  "screensaverUrlNotSet": "Niciun URL de imagine setat. Adăugați unul în Setări.",
+  "screensaverUrlLoadFailed": "Imaginea nu a putut fi încărcată."
+}

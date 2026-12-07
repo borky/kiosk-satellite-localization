@@ -1,0 +1,15 @@
+{
+  "@@locale": "ro",
+  "settingSendspinShowPlayerTitle": "Afișarea playerului flotant",
+  "settingSendspinShowPlayerDescription": "Cât timp se redă muzică, afișează peste tabloul de bord o fereastră mică de redare cu coperta, informațiile piesei și progresul. Poate fi trasă oriunde; poziția este memorată.",
+  "settingSendspinPlayerSizeTitle": "Dimensiunea playerului",
+  "settingSendspinPlayerSizeDescription": "„Compact” este o fereastră de redare mică și discretă. „Mare, cu comenzi” adaugă butoane pentru anterior, redare/pauză și următor, dimensionate pentru atingere, care controlează întregul grup de redare.",
+  "settingSendspinPausedHideMinutesTitle": "Ascunderea playerului întrerupt după",
+  "settingSendspinPausedHideMinutesDescription": "Cât timp rămâne pe ecran un player întrerupt. Se aplică atât playerului flotant, cât și vizualizării „Redare în curs”.",
+  "settingSendspinDismissKeepsPlayingTitle": "Continuarea redării la închidere",
+  "settingSendspinDismissKeepsPlayingDescription": "Glisarea rapidă a playerului flotant în afara ecranului îl ascunde fără a opri muzica.",
+  "mediaFloatingPage": "Player flotant",
+  "mediaFloatingHint": "Cardul mic de peste tabloul de bord",
+  "mediaCompact": "Compact",
+  "mediaLargeControls": "Mare, cu comenzi"
+}

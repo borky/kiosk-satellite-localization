@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "gestureValid": "Arată bine.",
+  "gestureValidationFailed": "Nu s-a putut valida.",
+  "gestureDomainMissing": "Domeniul {value} nu a fost găsit.",
+  "gestureServiceMissing": "Serviciul {value} nu a fost găsit.",
+  "gestureEntityMissing": "Entitatea {value} nu a fost găsită.",
+  "gestureEntityRequired": "Introduceți o entitate {domain}.*.",
+  "gestureScriptEntity": "Entitate script",
+  "gestureAutomationEntity": "Entitate automatizare",
+  "gestureEntityOptional": "Entitate (opțional)",
+  "gestureServiceData": "Date serviciu (opțional)",
+  "gestureServiceTitle": "Apelați un serviciu Home Assistant",
+  "gestureServiceJson": "Datele serviciului trebuie să fie un obiect JSON.",
+  "gestureEventType": "Tip eveniment",
+  "gestureEventData": "Date eveniment (opțional)",
+  "gestureEventTitle": "Emiteți un eveniment Home Assistant",
+  "gestureEventRequired": "Tipul evenimentului este obligatoriu.",
+  "gestureEventJson": "Datele evenimentului trebuie să fie un obiect JSON.",
+  "gestureServiceSearch": "Căutați servicii",
+  "gestureServiceChoose": "Alegeți un serviciu",
+  "gestureServiceNoEntity": "Nu este folosit de acest serviciu"
+}

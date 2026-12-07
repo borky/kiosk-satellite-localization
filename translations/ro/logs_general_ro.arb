@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "logsEntries": "{count} intrări",
+  "logsCopyLog": "Copiați jurnalul",
+  "logsShareLog": "Distribuiți jurnalul",
+  "logsCopied": "Copiat",
+  "logsCopyFailed": "Nu s-a putut copia",
+  "logsOnClipboard": "Jurnalul este în clipboard.",
+  "logsConsoleOnClipboard": "Jurnalul consolei este în clipboard."
+}

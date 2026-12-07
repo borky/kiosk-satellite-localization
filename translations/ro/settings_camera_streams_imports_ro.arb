@@ -1,0 +1,8 @@
+{
+  "@@locale": "ro",
+  "cameraStreamsImportHa": "Importați camerele din Home Assistant",
+  "cameraStreamsImportHaHelp": "Adăugați toate camerele din Home Assistant-ul conectat, redate prin WebRTC, HLS sau MJPEG. Un nou import adaugă camerele noi.",
+  "cameraStreamsImportFailed": "Importul a eșuat",
+  "cameraStreamsImportComplete": "Import finalizat",
+  "cameraStreamsImportCounts": "{added} adăugate, {missing} lipsă."
+}

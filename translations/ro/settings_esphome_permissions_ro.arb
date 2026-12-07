@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "esphomeLocation": "Locație",
+  "esphomeLocationSearch": "Permisiunea „Locație” de care au nevoie senzorii de locație.",
+  "esphomeBluetoothSearch": "Permisiunea „Dispozitive din apropiere” de care are nevoie proxy-ul Bluetooth pentru căutare.",
+  "esphomeLocationMissing": "Fără aceasta, receptorul GPS nu poate fi citit, iar senzorii de locație rămân necunoscuți.",
+  "esphomeLocationServicesOff": "Locația este dezactivată în setările dispozitivului, așa că receptorul nu livrează nimic.",
+  "esphomeLocationApproximate": "Este permisă doar locația aproximativă, iar receptorul GPS necesită locația exactă.",
+  "esphomeLocationGranted": "Senzorii de locație pot citi receptorul GPS.",
+  "esphomeBluetoothGranted": "Proxy-ul poate căuta dispozitive Bluetooth din apropiere.",
+  "esphomeBluetoothMissing": "Fără aceasta, proxy-ul nu poate căuta dispozitive.",
+  "esphomeBluetoothLocationMissing": "Android livrează rezultatele căutării Bluetooth, inclusiv balizele, doar cu permisiunea „Locație” acordată. Proxy-ul nu citește niciodată poziția dispozitivului.",
+  "esphomeBluetoothLocationOff": "Locația este dezactivată în setările dispozitivului, așa că căutarea Bluetooth nu găsește nimic.",
+  "esphomeBluetoothBeacons": "Căutarea Bluetooth poate auzi balize.",
+  "esphomeSent": "Trimis",
+  "esphomeNotsaved": "Nesalvat"
+}

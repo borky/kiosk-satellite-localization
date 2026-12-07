@@ -1,0 +1,21 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverGlanceEnabledTitle": "Dintr-o privire",
+  "settingScreensaverGlanceEnabledDescription": "Afișează pe economizorul de ecran un rând cu stările entităților Home Assistant.",
+  "settingScreensaverGlanceEntitiesTitle": "Entități",
+  "settingScreensaverGlanceEntitiesDescription": "Până la patru entități de afișat, fiecare cu un nume personalizat opțional.",
+  "settingScreensaverGlanceNowPlayingTitle": "Afișare în vizualizarea „Redare în curs”",
+  "settingScreensaverGlanceNowPlayingDescription": "Afișează rândul în vizualizarea „Redare în curs” pe tot ecranul. Rămâne ascuns cât timp se afișează versurile.",
+  "settingScreensaverGlanceHapticsTitle": "Feedback haptic",
+  "settingScreensaverGlanceHapticsDescription": "Dispozitivul vibrează când atingeți o entitate care are o acțiune la atingere. Necesită un motor de vibrații.",
+  "settingScreensaverGlanceTapSoundDescription": "Redă un sunet scurt când atingeți o entitate care are o acțiune la atingere.",
+  "settingScreensaverGlanceTapSoundVolumeDescription": "Cât de tare se redă sunetul la atingere, ca proporție din volumul media.",
+  "settingScreensaverGlanceFaceWhoDescription": "Cu „Persoane alese”, acțiunile la atingere rulează doar cât timp una dintre persoanele alese mai jos este recunoscută la chioșc.",
+  "settingScreensaverGlanceFacePeopleDescription": "Alegeți cine poate rula acțiunile la atingere. Dacă nu este aleasă nicio persoană, poate oricine este recunoscut.",
+  "screensaverOverlayShowing": "Afișate",
+  "screensaverOverlayNone": "Niciuna încă",
+  "screensaverOverlayGlancePage": "Dintr-o privire",
+  "screensaverOverlayGlanceHint": "Entități afișate peste economizorul de ecran",
+  "glanceUnavailable": "Indisponibil",
+  "glanceUnknown": "Necunoscut"
+}

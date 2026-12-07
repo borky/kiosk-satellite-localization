@@ -1,0 +1,20 @@
+{
+  "@@locale": "ro",
+  "drawerVersion": "Versiunea {version}",
+  "drawerUpdateAvailable": "Actualizare disponibilă",
+  "drawerUpdateInstall": "Versiunea {version} · atingeți pentru a instala",
+  "drawerUpdateChecking": "Se caută actualizări…",
+  "drawerUpdateCurrent": "La zi",
+  "drawerUpdateCurrentHelp": "Aveți cea mai recentă versiune.",
+  "drawerUpdateCheckFailed": "Căutarea actualizărilor a eșuat",
+  "drawerUpdateOffline": "Este dispozitivul conectat la internet?",
+  "drawerUpdateTo": "Actualizați la {version}",
+  "drawerUpdateInstructions": "Descărcarea începe când apăsați „Actualizați”. Android vă cere să confirmați instalarea.",
+  "drawerUpdateRelaunch": "Fără permisiunea „Afișare peste alte aplicații”, aplicația nu se poate redeschide singură după actualizare.",
+  "drawerUpdate": "Actualizați",
+  "drawerUpdateDownloading": "Se descarcă actualizarea",
+  "drawerUpdateStarting": "Se pornește…",
+  "drawerUpdateFailed": "Actualizarea a eșuat",
+  "drawerUpdates": "Actualizări",
+  "drawerNoReleaseNotes": "Nu există note de lansare."
+}

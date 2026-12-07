@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "settingHaReturnHomeEnabledTitle": "Revenire la vizualizarea principală a tabloului de bord",
+  "settingHaReturnHomeEnabledDescription": "Revine la tabloul de bord configurat mai sus după o perioadă de inactivitate.",
+  "settingHaReturnHomeSecondsTitle": "Revenire după (secunde)",
+  "settingHaReturnHomeSecondsDescription": "Perioada de inactivitate înainte ca chioșcul să revină.",
+  "haReturnHint": "Revenirea la vizualizarea principală în caz de inactivitate",
+  "haReturnDisabled": "Dezactivat cât timp „Rotația vizualizărilor tabloului de bord” este activă.",
+  "haReturnNoPath": "Tabloul de bord configurat nu are o cale de vizualizare la care să se revină.",
+  "haReturnPath": "Revine la „{path}” după expirarea timpului.",
+  "haReturnCompass": "Cu navigarea Compass, fiecare vizualizare de tablou de bord din aspect revine la vizualizarea aleasă pentru ea după expirarea timpului."
+}

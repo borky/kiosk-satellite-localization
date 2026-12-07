@@ -1,0 +1,20 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverCameraViewsTitle": "Vizualizări de camere",
+  "settingScreensaverCameraViewsDescription": "Vizualizările de camere afișate de economizorul de ecran, în această ordine.",
+  "settingScreensaverCameraViewSecondsTitle": "Secunde per vizualizare",
+  "settingScreensaverCameraViewSecondsDescription": "Cât timp rămâne fiecare vizualizare pe ecran înainte de următoarea. Cu o singură vizualizare selectată, nu se rotește nimic.",
+  "settingScreensaverCameraMuteTitle": "Dezactivarea sunetului tuturor vizualizărilor",
+  "settingScreensaverCameraMuteDescription": "Menține toate vizualizările fără sunet, chiar și o singură cameră.",
+  "screensaverMediaCameraPage": "Economizorul de ecran „Fluxuri camere”",
+  "screensaverMediaCameraHint": "Vizualizări afișate, secunde per vizualizare, sunet",
+  "screensaverMediaNoCameras": "Încă nicio vizualizare nu are camere. Adăugați una în „Fluxuri camere”.",
+  "screensaverMediaNoCamerasRemote": "Încă nicio vizualizare nu are camere",
+  "screensaverMediaAddCameras": "Adăugați una în „Fluxuri camere”.",
+  "screensaverMediaNoViews": "Niciuna încă. Alegeți vizualizările prin care trece economizorul de ecran.",
+  "screensaverMediaRotation": "În rotație (trageți pentru a reordona)",
+  "screensaverMediaAvailable": "Disponibile",
+  "screensaverMediaOneCamera": "{count} cameră",
+  "screensaverMediaCameras": "{count} camere",
+  "screensaverMediaPosition": "Poziția {index} · {cameras}"
+}

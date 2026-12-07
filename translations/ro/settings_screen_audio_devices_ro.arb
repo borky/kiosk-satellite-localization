@@ -1,0 +1,10 @@
+{
+  "@@locale": "ro",
+  "settingAudioMicDeviceTitle": "Microfon",
+  "settingAudioMicDeviceDescription": "Microfonul din care captează detectarea cuvântului de activare și interacțiunile vocale.",
+  "settingAudioSpeakerDeviceTitle": "Difuzor",
+  "settingAudioSpeakerDeviceDescription": "Ieșirea pentru sunetele Voice Satellite; redarea media urmează ruta sistemului.",
+  "screenAudioDevices": "Dispozitive audio",
+  "screenAudioSelectedDevice": "Dispozitiv selectat",
+  "screenAudioDisconnected": "{name} (neconectat)"
+}

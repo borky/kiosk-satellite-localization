@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "setupWelcome": "Bun venit",
+  "setupConnect": "Conectare",
+  "setupConnectSummary": "URL și token Home Assistant",
+  "setupDashboard": "Tablou de bord",
+  "setupDashboardSummary": "Ce afișează chioșcul",
+  "setupRecommendedSummary": "Setări recomandate",
+  "setupPermissions": "Permisiuni",
+  "setupPermissionsSummary": "De ce are nevoie configurarea"
+}

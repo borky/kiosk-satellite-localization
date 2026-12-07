@@ -1,0 +1,14 @@
+{
+  "@@locale": "ro",
+  "pluginCharts": "Grafice",
+  "pluginReadings": "Valori citite",
+  "pluginWaitingForSamples": "Se așteaptă eșantioane",
+  "pluginLatest": "Cea mai recentă",
+  "pluginSelected": "Selectată",
+  "pluginNoDataYet": "Încă nu există date",
+  "pluginTapOrDragToInspectSamplesDoubleTapTo": "Atingeți sau trageți pentru a inspecta eșantioanele. Atingeți de două ori pentru a urmări cele mai recente.",
+  "pluginNoData": "Fără date",
+  "pluginOn": "Activat",
+  "pluginEmpty": "Gol",
+  "pluginChartKeyboardHelp": "Folosiți tastele săgeți pentru a inspecta eșantioanele și End pentru cel mai recent."
+}

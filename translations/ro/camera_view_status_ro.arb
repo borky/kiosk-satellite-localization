@@ -1,0 +1,15 @@
+{
+  "@@locale": "ro",
+  "cameraViewerConnecting": "Se conectează...",
+  "cameraViewerReconnecting": "Se reconectează...",
+  "cameraViewerTrying": "Se încearcă {transport}...",
+  "cameraViewerCannotDecode": "Acest dispozitiv nu poate decoda {codec}",
+  "cameraViewerCannotDecodeStream": "Acest dispozitiv nu poate decoda acest flux",
+  "cameraViewerHaRetry": "Home Assistant nu poate fi accesat. Se reîncearcă în {seconds} s",
+  "cameraViewerServerRetry": "Serverul de camere nu poate fi accesat. Se reîncearcă în {seconds} s",
+  "cameraViewerConnectionRetry": "Conexiunea a eșuat. Se reîncearcă în {seconds} s",
+  "cameraViewerStartDelayedRetry": "Serverul de camere nu a putut porni acest flux. Se reîncearcă în {seconds} s",
+  "cameraViewerMissingRetry": "Fluxul nu a fost găsit pe serverul de camere. Se reîncearcă în {seconds} s",
+  "cameraViewerLoginRetry": "Serverul de camere a respins autentificarea. Se reîncearcă în {seconds} s",
+  "cameraViewerDoubleTapHint": "Atingeți de două ori pentru a închide"
+}

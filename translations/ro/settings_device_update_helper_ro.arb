@@ -1,0 +1,15 @@
+{
+  "@@locale": "ro",
+  "deviceHelperPage": "Asistent opțional pentru actualizări",
+  "deviceHelperStatus": "Starea asistentului",
+  "deviceHelperError": "Asistentul pentru actualizări nu a putut fi verificat.",
+  "deviceHelperUnneeded": "Android poate acum instala actualizările silențios. Asistentul nu este necesar.",
+  "deviceHelperIntro": "În prezent, acest dispozitiv necesită confirmare pe ecran pentru a instala actualizări prin Android. Asistentul opțional permite Kiosk Satellite să instaleze actualizări fără nicio atingere.",
+  "deviceHelperBusy": "Se instalează o actualizare.",
+  "deviceHelperReady": "Pregătit. Actualizările se instalează fără confirmare.",
+  "deviceHelperUnavailable": "Indisponibil. Porniți asistentul prin ADB pentru a activa actualizările fără confirmare.",
+  "deviceHelperLifetime": "Asistentul supraviețuiește repornirilor și actualizărilor aplicației, dar se oprește după repornirea dispozitivului. Rulați comanda de pe un computer cu ADB pentru a-l porni din nou. Computerul se poate deconecta apoi.",
+  "deviceHelperStart": "Porniți prin ADB",
+  "deviceHelperGuide": "Ghid de configurare",
+  "deviceHelperGuideHelp": "Citiți instrucțiunile și cerințele asistentului pentru actualizări."
+}

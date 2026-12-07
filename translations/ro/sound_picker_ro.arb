@@ -1,0 +1,18 @@
+{
+  "@@locale": "ro",
+  "intercomBuiltinRing": "Sonerie integrată",
+  "intercomBuiltinChime": "Semnal sonor integrat",
+  "intercomMissingFile": "{file} (lipsă)",
+  "intercomAddSound": "Adăugați un sunet",
+  "intercomCopySoundHelp": "Copiați un fișier de sunet de pe acest dispozitiv în dosarul de sunete.",
+  "intercomUploadSoundHelp": "Încărcați un fișier de sunet de pe acest computer în dosarul de sunete.",
+  "intercomUpload": "Încărcați",
+  "intercomUploading": "Se încarcă…",
+  "intercomUnsupportedSound": "Sunet neacceptat",
+  "intercomChooseSound": "Sunet neacceptat: alegeți un fișier MP3, OGG, WAV, FLAC, M4A sau AAC.",
+  "intercomCopyFailed": "Fișierul nu a putut fi copiat",
+  "intercomUploadFailed": "Încărcarea a eșuat: {error}",
+  "intercomSaveFailed": "Nesalvat: {error}",
+  "intercomSoundFilename": "Introduceți un nume de fișier, nu o cale.",
+  "intercomSoundFormats": "Alegeți un fișier MP3, OGG, WAV, FLAC, M4A sau AAC."
+}

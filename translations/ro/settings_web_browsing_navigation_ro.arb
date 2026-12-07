@@ -1,0 +1,18 @@
+{
+  "@@locale": "ro",
+  "settingAutoReloadOnErrorTitle": "Reîncărcare automată la eroare",
+  "settingAutoReloadOnErrorDescription": "Recuperează automat chioșcul după erorile paginii și blocările aplicației.",
+  "settingPullToRefreshTitle": "Activarea tragerii pentru reîmprospătare",
+  "settingPullToRefreshDescription": "Tragerea în jos din partea de sus a paginii o reîncarcă. Dezactivat implicit: pe un tablou de bord derulabil, o tragere accidentală se întâmplă ușor.",
+  "settingPullToRefreshClearCacheTitle": "Golirea cache-ului la tragerea pentru reîmprospătare",
+  "settingPullToRefreshClearCacheDescription": "O tragere golește și cache-ul web și modelele cuvântului de activare înainte de reîncărcare, astfel încât totul revine actualizat. Autentificarea și datele salvate ale paginii sunt păstrate.",
+  "settingBrowserZoomTitle": "Nivel de zoom",
+  "settingBrowserZoomDescription": "Scalează întreaga pagină. Peste 1x pentru tabletele de perete privite de la distanță; sub 1x încape mai mult din tabloul de bord pe un ecran mic.",
+  "settingPinchToZoomTitle": "Activarea ciupirii pentru zoom",
+  "settingPinchToZoomDescription": "Mărirea paginii prin ciupire cu două degete. Dezactivat implicit, astfel încât tabloul de bord al chioșcului să rămână fix la atingeri întâmplătoare.",
+  "settingDisableScrollingTitle": "Dezactivarea derulării",
+  "settingDisableScrollingDescription": "Fixează pagina pe loc astfel încât să nu poată fi derulată în nicio direcție. Atingerile și butoanele funcționează în continuare.",
+  "browserCrashPermissionHelp": "Fără aceasta, chioșcul nu poate reveni după o blocare.",
+  "browserCrashPermissionMissing": "Lipsește permisiunea „Afișare peste alte aplicații”",
+  "browserCrashPermissionRemoteHelp": "Fără ea, chioșcul nu se poate readuce singur după o blocare. Ecranul de acordare apare pe tabletă."
+}

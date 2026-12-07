@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverImmichAlbumTitle": "Sursa media",
+  "settingScreensaverImmichAlbumDescription": "Întreaga bibliotecă sau albumele alese.",
+  "settingScreensaverImmichPhotosOnlyTitle": "Doar fotografii",
+  "settingScreensaverImmichPhotosOnlyDescription": "Omite videoclipurile din prezentare.",
+  "settingScreensaverImmichCacheTitle": "Salvarea locală a conținutului media",
+  "settingScreensaverImmichCacheDescription": "Păstrează copii pe dispozitiv, astfel încât imaginile să se încarce instantaneu.",
+  "settingScreensaverImmichCacheMaxTitle": "Dimensiunea cache-ului (elemente)",
+  "settingScreensaverImmichCacheMaxDescription": "Cele mai vechi elemente sunt șterse când cache-ul este plin.",
+  "screensaverMediaAll": "Tot conținutul media",
+  "screensaverMediaAllDevice": "Tot conținutul media.",
+  "screensaverMediaNoAlbums": "Încă nu există albume. Creați mai întâi unul în Immich.",
+  "screensaverMediaAlbumsFailed": "Albumele nu au putut fi listate",
+  "screensaverMediaListError": "Nu au putut fi listate: {error}",
+  "screensaverMediaListingFailed": "listarea a eșuat",
+  "screensaverMediaItems": "{count} elemente",
+  "screensaverMediaCached": "{count} în cache, {size}"
+}

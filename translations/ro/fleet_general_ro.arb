@@ -1,0 +1,15 @@
+{
+  "@@locale": "ro",
+  "fleetFleetManagementNeedsTheRemoteAdmin": "Gestionarea flotei necesită administrarea la distanță",
+  "fleetKiosksFindEachOtherThroughItTurnOnRemote": "Chioșcurile se găsesc între ele prin aceasta. Activați „Gestionare la distanță” și „Găsirea altor chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
+  "fleetLeadThisFleet": "Conducerea acestei flote",
+  "fleetSyncThisKioskSSettingsToItsFollowersRequires": "Sincronizați setările acestui chioșc cu urmăritorii săi. Toate chioșcurile trebuie să ruleze aceeași versiune.",
+  "fleetAKioskThatFollowsALeaderCannotLead": "Un chioșc care urmează un chioșc principal nu poate conduce.",
+  "fleetFollowers": "Urmăritori",
+  "fleetProfiles": "Profiluri",
+  "fleetLeader": "Chioșc principal",
+  "fleetLearnWhichSettingsSyncAndWhichDoNotIn": "Aflați ce setări se sincronizează și care nu în ",
+  "fleetFleetManagementDocumentation": "documentația despre gestionarea flotei",
+  "fleetMore": "Mai multe",
+  "fleetSearchFollowers": "Chioșcurile conduse de acesta, starea lor și o modalitate de a adăuga unul."
+}

@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "setupRemoteHeading": "Administrare la distanță",
+  "setupTitle": "Configurați\nKiosk Satellite",
+  "setupWelcomeLead": "Transformați această tabletă într-un chioșc Home Assistant. Configurarea durează câteva minute, iar acest asistent vă ghidează pas cu pas.",
+  "setupDeviceName": "Numele dispozitivului",
+  "setupDeviceNameHelp": "Cum se numește acest chioșc în Home Assistant, în administrarea la distanță și în rețea. Îl puteți schimba oricând în Setări, Dispozitiv.",
+  "setupEnableRemote": "Activați administrarea la distanță",
+  "setupEnableRemoteHelp": "Puteți gestiona în continuare acest chioșc dintr-un browser web după configurare, unde lipirea tokenului de acces Home Assistant este mult mai ușoară.",
+  "setupRemotePassword": "Parola pentru administrarea la distanță",
+  "setupRestoreHeading": "Restaurați o copie de rezervă",
+  "setupRestore": "Restaurați dintr-un fișier de configurație",
+  "setupRestoreHelp": "Importați o configurație exportată din Kiosk Satellite și omiteți restul acestui asistent. Setările, tabloul de bord și autentificarea vin toate odată cu ea.",
+  "setupServicePermissions": "Permisiuni recomandate pentru serviciu",
+  "setupPasswordShort": "Parolă prea scurtă",
+  "setupPasswordMinimum": "Folosiți cel puțin 4 caractere.",
+  "setupRemoteAddress": "Puteți continua această configurare de la distanță dintr-un browser web la {address}, indiferent dacă comutatorul de mai sus este activat sau nu.",
+  "remoteWelcomeTitle": "Bun venit în Kiosk Satellite",
+  "remoteWelcomePassword": "Această tabletă așteaptă să fie configurată. Mai întâi, protejați această administrare la distanță cu o parolă.",
+  "remoteWelcomeReady": "Această tabletă așteaptă să fie configurată. Parola pentru administrarea la distanță este deja setată; tastați una nouă aici pentru a o schimba.",
+  "remoteInitialPassword": "Parolă de administrator (min. 4 caractere)",
+  "remoteNewPassword": "Parolă nouă de administrator (lăsați gol pentru a o păstra pe cea curentă)"
+}

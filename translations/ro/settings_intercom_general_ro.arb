@@ -1,0 +1,20 @@
+{
+  "@@locale": "ro",
+  "settingIntercomEnabledTitle": "Activarea interfonului",
+  "settingIntercomEnabledDescription": "Permite apelarea celorlalte chioșcuri din această rețea și preluarea apelurilor lor.",
+  "settingIntercomKeyTitle": "Cheia interfonului",
+  "settingIntercomKeyDescription": "Chioșcurile cu aceeași cheie se pot apela între ele. Gestionarea flotei o poate sincroniza.",
+  "settingIntercomKeyPlaceholder": "Creată la activarea interfonului",
+  "intercomNeedsAdmin": "Interfonul necesită administrarea la distanță",
+  "intercomAdminHelp": "Chioșcurile se găsesc și comunică între ele prin aceasta. Activați „Gestionare la distanță” și „Găsirea altor chioșcuri” în secțiunea Dispozitiv, apoi reveniți.",
+  "intercomChangeKey": "Schimbați cheia",
+  "intercomChangeKeyHelp": "Lipiți cheia de pe alt chioșc sau creați una nouă.",
+  "intercomChange": "Schimbați",
+  "intercomKeyWarning": "Chioșcurile cu această cheie se pot apela între ele. O cheie nouă deconectează acest chioșc de celelalte până când o primesc și ele.",
+  "intercomRegenerate": "Regenerați",
+  "intercomKeyChanged": "Cheie schimbată",
+  "intercomNotSet": "Nesetată",
+  "intercomOpen": "Deschideți",
+  "settingIntercomTlsTitle": "Criptarea comunicațiilor",
+  "settingIntercomTlsDescription": "Folosește TLS pentru a cripta apelurile prin interfon dintre chioșcuri. Toate chioșcurile din apel trebuie să aibă această opțiune activată."
+}

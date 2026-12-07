@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "settingSendspinLyricsEnabledTitle": "Activarea versurilor",
+  "settingSendspinLyricsEnabledDescription": "Versuri sincronizate în vizualizarea „Redare în curs”, pentru toate sursele de player.",
+  "settingSendspinLyricsSourceTitle": "Sursa versurilor",
+  "settingSendspinLyricsSourceDescription": "De unde provin versurile. Music Assistant necesită adresa serverului și tokenul în pagina sa.",
+  "settingSendspinLyricsFallbackTitle": "Music Assistant ca rezervă",
+  "settingSendspinLyricsFallbackDescription": "Dacă LRCLIB nu este accesibil, este întrebat Music Assistant. Necesită conexiunea Music Assistant.",
+  "settingSendspinLyricsOffsetTitle": "Sincronizarea versurilor",
+  "settingSendspinLyricsOffsetDescription": "Decalează versurile față de muzică. O valoare pozitivă afișează fiecare rând mai devreme, una negativă mai târziu. Merită o ajustare la piesele constant decalate.",
+  "mediaLyricsPage": "Versuri",
+  "mediaLyricsHint": "Versuri sincronizate, sursa și sincronizarea lor"
+}

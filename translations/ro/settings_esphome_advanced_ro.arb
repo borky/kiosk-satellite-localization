@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "settingEsphomeRealMacTitle": "Folosirea adresei MAC Wi-Fi reale",
+  "settingEsphomeRealMacDescription": "Home Assistant leagă acest chioșc de același dispozitiv pe care îl urmăresc deja integrările de rețea. Modificarea creează un dispozitiv ESPHome nou în Home Assistant.",
+  "settingEsphomeMacOverrideTitle": "Falsificarea adresei MAC Wi-Fi",
+  "settingEsphomeMacOverrideDescription": "Deoarece adresa MAC nu poate fi determinată, puteți introduce propria adresă în acest câmp. Modificarea creează un dispozitiv ESPHome nou în Home Assistant.",
+  "esphomeAdvanced": "Setări avansate",
+  "esphomeAdvancedHelp": "Adresă MAC Wi-Fi reală sau falsificată",
+  "esphomeMacInvalid": "Introduceți o adresă MAC validă.",
+  "esphomeMacHardware": "Se raportează {mac}.",
+  "esphomeMacManual": "Se raportează {mac}, introdusă mai jos.",
+  "esphomeMacUnavailable": "Android nu dezvăluie adresa hardware a acestui dispozitiv."
+}

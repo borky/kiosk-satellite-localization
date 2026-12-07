@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverWidgetsEnabledTitle": "Activarea widgeturilor economizorului de ecran",
+  "settingScreensaverWidgetsEnabledDescription": "Suprapuneri mici în colțurile economizorului de ecran.",
+  "settingScreensaverWidgetsTitle": "Widgeturi",
+  "settingScreensaverWidgetsDescription": "Suprapuneri mici în colțurile economizorului de ecran.",
+  "settingScreensaverWidgetScaleTitle": "Scalarea globală a widgeturilor",
+  "settingScreensaverWidgetScaleDescription": "Scalează toate widgeturile împreună pentru a se potrivi mai bine cu dimensiunea ecranului. Fiecare widget își păstrează scala proprie față de celelalte.",
+  "settingScreensaverWidgetFontTitle": "Familia globală de fonturi",
+  "settingScreensaverWidgetFontDescription": "Fontul cu care este desenat fiecare widget. Un widget își poate alege propriul font.",
+  "settingScreensaverWidgetFontWeightTitle": "Grosimea globală a fontului",
+  "settingScreensaverWidgetFontWeightDescription": "Cât de gros este desenat textul fiecărui widget. Implicit este grosimea proprie a fiecărei linii. Un widget își poate alege propria grosime.",
+  "settingScreensaverWidgetTextShadowTitle": "Umbră pentru text",
+  "settingScreensaverWidgetTextShadowDescription": "Adaugă o umbră textului widgeturilor pentru lizibilitate pe fotografii.",
+  "settingScreensaverVignetteStrengthTitle": "Intensitatea vinietei",
+  "settingScreensaverVignetteStrengthDescription": "Cât de întunecată este umbrirea din spatele widgeturilor, pentru lizibilitate pe fotografiile luminoase. 0 o dezactivează.",
+  "screensaverOverlayWidgetsEmpty": "Încă niciun widget",
+  "screensaverOverlayShow": "Afișați acest widget",
+  "screensaverOverlayRemove": "Eliminați widgetul",
+  "screensaverOverlayAdd": "Adăugați un widget",
+  "screensaverOverlayAddHelp": "Un ceas mic, vremea, bateria sau o entitate într-un colț.",
+  "screensaverOverlayWidgetsHint": "Suprapuneri în colțuri și scala lor"
+}

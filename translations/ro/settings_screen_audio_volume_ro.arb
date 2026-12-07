@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "settingMediaVolumeTitle": "Volumul media",
+  "settingMediaVolumeDescription": "Muzica și video se redau la această proporție din volumul principal. Volumul playerului Sendspin din Music Assistant mută acest glisor.",
+  "settingAssistantVolumeTitle": "Volumul asistentului",
+  "settingAssistantVolumeDescription": "Răspunsurile vocale și semnalele sonore se redau la această proporție din volumul principal, independent de volumul media.",
+  "settingIntercomVolumeTitle": "Volumul interfonului",
+  "settingIntercomVolumeDescription": "Vocea celuilalt chioșc și anunțurile se redau la această proporție din volumul principal.",
+  "screenAudioVolume": "Volum audio",
+  "screenAudioMasterVolume": "Volum principal",
+  "screenAudioMasterHelp": "Volumul dispozitivului. Volumele media, al interfonului și al asistentului sunt proporționale cu acesta."
+}

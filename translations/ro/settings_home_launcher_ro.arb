@@ -1,0 +1,7 @@
+{
+  "@@locale": "ro",
+  "settingHomeLauncherEnabledTitle": "Funcționare ca ecran principal",
+  "settingHomeLauncherEnabledDescription": "Înregistrează Kiosk Satellite ca ecran principal al dispozitivului: chioșcul pornește la boot și fiecare apăsare pe Acasă revine la el. Se dezactivează singur și restabilește lansatorul anterior dacă aplicația nu reușește să pornească de mai multe ori.",
+  "settingHomeKeepPinningTitle": "Păstrarea fixării ecranului",
+  "settingHomeKeepPinningDescription": "Fixează ecranul chiar și cât timp Kiosk Satellite este ecranul principal. Blochează nativ aplicațiile recente și butonul Înapoi, dar readuce dialogul de confirmare a fixării pe dispozitivele fără device owner."
+}

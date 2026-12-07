@@ -1,0 +1,8 @@
+{
+  "@@locale": "ro",
+  "setupChooseDashboard": "Alegeți un tablou de bord",
+  "setupDashboardHelp": "Acesta este tabloul de bord pe care îl va afișa chioșcul la pornire.",
+  "setupSelectDashboard": "Selectați un tablou de bord",
+  "setupSelectDashboardHelp": "Alegeți tabloul de bord pe care îl va afișa chioșcul. Îl puteți schimba ulterior în Setări.",
+  "setupHeadlessGrants": "Acest dispozitiv nu are ecran, așa că Android nu le poate cere pe el. Acordați-le pe fiecare prin adb, apoi finalizați aici."
+}

@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "androidServiceChannelHelp": "Afișată cât timp serviciul Kiosk Satellite menține aplicația în funcțiune cu ecranul oprit sau în spatele altei aplicații.",
+  "androidServiceListening": "ascultă cuvântul de activare",
+  "androidServiceRtspAudio": "audio de la microfon prin RTSP activat",
+  "androidServiceEsphome": "servește ESPHome",
+  "androidServiceBluetooth": "retransmite dispozitive Bluetooth",
+  "androidServiceCamera": "supraveghează camera",
+  "androidServiceLocation": "raportează locația",
+  "androidServiceRemote": "servește administrarea la distanță",
+  "androidServiceKiosk": "protejează modul chioșc",
+  "androidServiceSessions": "menține conexiunea cu Home Assistant"
+}

@@ -1,0 +1,6 @@
+{
+  "@@locale": "ro",
+  "lockdownOverlayHeld": "Scutul de blocare poate acoperi tot ecranul.",
+  "lockdownOverlayMissing": "Fără aceasta, scutul acoperă doar aplicația. Ecranul de acordare apare pe tabletă.",
+  "lockdownPermissionsSearch": "Permisiunile de care depind protecțiile de blocare."
+}

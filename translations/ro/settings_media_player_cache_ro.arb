@@ -1,0 +1,9 @@
+{
+  "@@locale": "ro",
+  "mediaCacheTitle": "Cache pentru coperte",
+  "mediaCacheReadFailed": "Dimensiunea cache-ului nu a putut fi citită.",
+  "mediaCacheClearFailed": "Cache-ul nu a putut fi golit.",
+  "mediaCacheChecking": "Se verifică dimensiunea cache-ului...",
+  "mediaCacheClearing": "Se golește...",
+  "mediaCacheUsage": "Utilizat: {used} din {limit}. Miniaturile din coada de redare sunt salvate automat în cache."
+}

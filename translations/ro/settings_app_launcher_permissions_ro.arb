@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "launcherOverlayHeld": "Kiosk Satellite se poate readuce în prim-plan și poate observa atingerile din cealaltă aplicație.",
+  "launcherOverlayMissing": "Fără aceasta, chioșcul nu poate reveni singur, iar atingerile din cealaltă aplicație trec neobservate.",
+  "launcherOverlayRemote": "Fără aceasta, chioșcul nu poate reveni singur, iar atingerile din cealaltă aplicație trec neobservate. Ecranul de acordare apare pe tabletă.",
+  "launcherBatteryMissing": "Android poate întrerupe aplicația aflată în spatele celeilalte, iar un ceas întrerupt nu mai readuce chioșcul.",
+  "launcherBatteryRemote": "Android poate întrerupe aplicația aflată în spatele celeilalte, iar un ceas întrerupt nu mai readuce chioșcul. Dialogul de acordare apare pe tabletă.",
+  "launcherNotificationAccessHeld": "Chioșcul nu revine cât timp se redă video sau muzică în altă aplicație.",
+  "launcherNotificationAccessMissing": "Fără aceasta, chioșcul nu poate ști când se redă video sau muzică și revine oricum.",
+  "launcherNotificationAccessRemote": "Fără aceasta, chioșcul nu poate ști când se redă video sau muzică și revine oricum. Ecranul de acordare apare pe tabletă.",
+  "launcherPermissionsSearch": "Permisiunile de care depinde „Revenire automată”."
+}

@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "aboutCheckNow": "Căutați actualizări acum",
+  "aboutChecking": "Se caută…",
+  "aboutCheckFailed": "Căutarea actualizărilor a eșuat. Poate dispozitivul accesa GitHub?",
+  "aboutOverlayMissing": "Lipsește permisiunea „Afișare peste alte aplicații”",
+  "aboutOverlayHelp": "Fără ea, aplicația nu se poate redeschide singură după actualizare. Ecranul de acordare apare pe tabletă.",
+  "aboutDownloadProgress": "Se descarcă… {percent}%",
+  "aboutDownloadFailed": "Actualizarea a eșuat: {error}",
+  "aboutAlreadyCurrent": "Deja la zi",
+  "aboutInstallHelp": "Descărcarea are loc pe tabletă; instalarea trebuie confirmată pe ecranul tabletei.",
+  "aboutSystem": "Sistem",
+  "aboutSystemVersion": "Versiune ROM",
+  "aboutSystemVerifying": "Se verifică…",
+  "aboutSystemInstalling": "Se instalează…",
+  "aboutSystemRestartHelp": "Dispozitivul repornește de două ori pentru a instala actualizarea și este offline câteva minute.",
+  "aboutSystemManual": "Imagine nouă disponibilă",
+  "aboutSystemManualHelp": "Versiunea {version} a noii imagini pentru Echo Dot se instalează manual, nu ca actualizare."
+}

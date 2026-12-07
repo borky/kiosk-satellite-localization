@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverGlanceScaleTitle": "Scalarea rândului",
+  "settingScreensaverGlanceScaleDescription": "Scalează rândul pentru a se potrivi mai bine cu dimensiunea ecranului.",
+  "settingScreensaverGlanceFontTitle": "Familia de fonturi",
+  "settingScreensaverGlanceFontDescription": "Fontul cu care este desenat rândul.",
+  "settingScreensaverGlanceFontWeightTitle": "Grosimea fontului",
+  "settingScreensaverGlanceFontWeightDescription": "Cât de gros este desenat textul rândului. Implicit este grosimea proprie a fiecărei linii: nume normale, valori seminegre.",
+  "settingScreensaverGlanceHideNamesTitle": "Ascunderea numelor",
+  "settingScreensaverGlanceHideNamesDescription": "Afișează doar pictograma și valoarea, cu valoarea desenată mai mare.",
+  "settingScreensaverGlanceBwIconsTitle": "Pictograme monocrome",
+  "settingScreensaverGlanceBwIconsDescription": "Păstrează toate pictogramele în gri neutru în locul culorii stării lor.",
+  "settingScreensaverGlanceTextOnlyTitle": "Stil text flotant",
+  "settingScreensaverGlanceTextOnlyDescription": "Afișează entitățile ca text flotant în loc de etichete.",
+  "screensaverOverlayAppearance": "Aspect"
+}

@@ -1,0 +1,11 @@
+{
+  "@@locale": "ro",
+  "logsSystemLog": "Jurnalul de sistem Android pentru această aplicație (aici apar blocările)",
+  "logsErrors": "Erori și blocări",
+  "logsWarnings": "Avertismente",
+  "logsInfo": "Informații și depanare",
+  "logsNoMatches": "Nicio linie potrivită. Activați mai multe tipuri mai sus pentru a vedea jurnalul complet.",
+  "logsUnavailable": "logcat indisponibil",
+  "logsReadFailed": "logcat nu a putut fi citit: {error}",
+  "logsUnknown": "necunoscut"
+}

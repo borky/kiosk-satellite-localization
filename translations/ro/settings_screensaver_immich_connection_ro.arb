@@ -1,0 +1,22 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverImmichUrlTitle": "Adresa serverului",
+  "settingScreensaverImmichUrlDescription": "Adresa serverului Immich, cu portul său.",
+  "settingScreensaverImmichApiKeyTitle": "Cheie API",
+  "settingScreensaverImmichApiKeyDescription": "Creată în Immich, în Setările contului → Chei API.",
+  "screensaverMediaImmichPage": "Economizorul de ecran „Media Immich”",
+  "screensaverMediaImmichHint": "Server, media, prezentare, metadate, filtre",
+  "screensaverMediaServerConnection": "Conexiunea cu serverul",
+  "screensaverMediaValidateFailedLog": "Validarea a eșuat. Consultați jurnalul aplicației pentru apelul care a eșuat.",
+  "screensaverMediaValidateFailed": "Validarea a eșuat.",
+  "screensaverMediaNoAnswer": "Dispozitivul nu a răspuns.",
+  "screensaverMediaAddressFirst": "Introduceți mai întâi adresa serverului.",
+  "screensaverMediaKeyFirst": "Introduceți mai întâi o cheie API.",
+  "screensaverMediaBadAddress": "Adresa serverului nu este un URL valid.",
+  "screensaverMediaKeyRejected": "Cheia API a fost respinsă.",
+  "screensaverMediaScopeMissing": "Cheii API îi lipsește permisiunea {scope}.",
+  "screensaverMediaPermissionMissing": "Cheii API îi lipsește o permisiune: {error}",
+  "screensaverMediaServerError": "Serverul a răspuns {status}: {error}",
+  "screensaverMediaUnreachable": "Nu s-a putut accesa {url}.",
+  "screensaverMediaTalkError": "Nu s-a putut comunica cu serverul: {error}"
+}

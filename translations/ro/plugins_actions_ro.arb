@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "pluginActions": "Acțiuni",
+  "pluginKioskDrawer": "Meniul lateral al chioșcului",
+  "pluginToAssignAGestureOpenGesturesAndChooseRun": "Pentru a atribui un gest, deschideți „Gesturi” și alegeți „Rulați o acțiune de plugin”.",
+  "pluginShowInKioskDrawer": "Afișați în meniul lateral al chioșcului",
+  "pluginAlsoAvailableWhileLockedIfTheKioskDrawerIs": "Disponibil și când ecranul este blocat, dacă meniul lateral al chioșcului este permis.",
+  "pluginExposeToHomeAssistant": "Expuneți în Home Assistant",
+  "pluginAddsAButtonToTheKioskEsphomeDeviceRequires": "Adaugă un buton la dispozitivul ESPHome al chioșcului. Necesită ESPHome și entități native.",
+  "pluginConfigureName": "Configurați {name}",
+  "pluginThePluginDidNotAnswerInTime": "Pluginul nu a răspuns la timp.",
+  "pluginNoChoicesYetRefreshToLookForThem": "Încă nu există opțiuni. Reîmprospătați pentru a le căuta.",
+  "pluginThisChoiceIsNoLongerListed": "Această opțiune nu mai este listată.",
+  "pluginDashboardLink": "Link pentru tabloul de bord",
+  "pluginDashboardLinkHint": "Setați acțiunea la atingere a unui buton din tabloul de bord către acest link."
+}

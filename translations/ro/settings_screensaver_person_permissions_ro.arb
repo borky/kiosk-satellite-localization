@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "screensaverDetectionPermissions": "Permisiuni de sistem necesare",
+  "screensaverDetectionLogAccess": "Acces la jurnale",
+  "screensaverDetectionChecking": "Se verifică...",
+  "screensaverDetectionReadable": "Senzorul de persoane al dispozitivului poate fi citit.",
+  "screensaverDetectionRestartRequired": "Acordată. Reporniți Kiosk Satellite pentru a o aplica.",
+  "screensaverDetectionGrantHelp": "Această permisiune poate fi acordată doar prin ADB. Documentația Meta Portal conține comanda completă. Reporniți apoi Kiosk Satellite.",
+  "screensaverDetectionGrantRemoteHelp": "Această permisiune poate fi acordată doar prin ADB. Mai jos este comanda completă, gata de copiat. Reporniți apoi Kiosk Satellite.",
+  "screensaverDetectionGranted": "Acordată",
+  "screensaverDetectionMissing": "Lipsă",
+  "screensaverDetectionRestart": "Reporniți",
+  "screensaverDetectionRestartRemote": "Reporniți pe dispozitiv",
+  "screensaverDetectionLogRestart": "Accesul la jurnale este acordat, dar intră în vigoare la repornirea Kiosk Satellite.",
+  "screensaverDetectionLogMissing": "Accesul la jurnale nu este acordat."
+}

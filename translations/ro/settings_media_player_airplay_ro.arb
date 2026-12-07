@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "settingAirplayEnabledTitle": "Activarea receptorului AirPlay",
+  "settingAirplayEnabledDescription": "Dispozitivul apare ca difuzor AirPlay în meniul AirPlay al unui iPhone, iPad sau Mac.",
+  "settingAirplayNameTitle": "Numele difuzorului",
+  "settingAirplayNameDescription": "Numele din meniul AirPlay. Dacă este gol, se folosește numele dispozitivului.",
+  "settingAirplaySenderVolumeTitle": "Urmarea volumului dispozitivului sursă",
+  "settingAirplaySenderVolumeDescription": "Controlul de volum de pe iPhone, iPad sau Mac schimbă cât de tare redă acest dispozitiv. Când este dezactivată, contează doar volumul acestui dispozitiv.",
+  "settingAirplaySyncOffsetDescription": "O valoare negativă face ca acest dispozitiv să redea mai devreme, pentru a alinia sunetul cu imaginea video de pe dispozitivul sursă. Se aplică imediat.",
+  "settingAirplayTakeoverTitle": "Preluarea redării de către alt dispozitiv",
+  "settingAirplayTakeoverDescription": "Un al doilea iPhone, iPad sau Mac poate prelua redarea cât timp redă primul. Când este dezactivată, acesta trebuie să aștepte până se deconectează primul.",
+  "mediaAirplayHint": "Redare audio de pe un iPhone, iPad sau Mac"
+}

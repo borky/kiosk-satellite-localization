@@ -1,0 +1,8 @@
+{
+  "@@locale": "ro",
+  "mediaNothingQueued": "Nimic în coada de redare",
+  "mediaChapters": "Capitole",
+  "mediaNowPlaying": "Se redă acum",
+  "mediaUpNext": "Urmează",
+  "mediaUnnamedChapter": "Capitolul {number}"
+}

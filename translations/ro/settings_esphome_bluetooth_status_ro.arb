@@ -1,0 +1,13 @@
+{
+  "@@locale": "ro",
+  "esphomeNearby": "Dispozitive din apropiere",
+  "esphomeNearbySearch": "Dispozitivele Bluetooth auzite de acest chioșc, cu numele lor, acolo unde sunt cunoscute.",
+  "esphomeNearbyEmpty": "Încă nu s-a auzit nimic.",
+  "esphomeNearbyWaiting": "Încă nu s-a auzit nimic. Dispozitivele apar aici după ce proxy-ul începe căutarea.",
+  "esphomeRotating": "(adresă rotativă)",
+  "esphomeNearbyCount": "Se afișează primele {count} din {total}.",
+  "esphomeSlots": "Prin acest proxy se pot conecta simultan până la {count} dispozitive. Home Assistant direcționează celelalte dispozitive prin alte proxy-uri.",
+  "esphomeSecondsAgo": "acum {count} s",
+  "esphomeMinutesAgo": "acum {count} min",
+  "esphomeHoursAgo": "acum {count} h"
+}

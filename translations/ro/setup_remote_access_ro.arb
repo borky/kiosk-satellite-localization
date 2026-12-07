@@ -1,0 +1,8 @@
+{
+  "@@locale": "ro",
+  "setupPasswordFirst": "Setați mai întâi parola de administrator",
+  "setupPasswordBeforeImport": "Tastați mai sus o parolă de administrator (cel puțin 4 caractere), apoi importați copia de rezervă.",
+  "setupPasswordFailed": "Parola nu a putut fi setată",
+  "setupPasswordExists": "O parolă este deja setată",
+  "setupPasswordExistsHelp": "Conectați-vă cu parola setată pe tabletă pentru a continua aici. Se reîncarcă…"
+}

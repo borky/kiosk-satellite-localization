@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "settingAnnouncementsEnabledTitle": "Activarea anunțurilor",
+  "settingAnnouncementsEnabledDescription": "Redă anunțurile pe care Home Assistant le trimite cu acțiunea announce.",
+  "esphomeTtsSection": "Text în vorbire",
+  "settingAnnouncementsTtsEngineTitle": "Motor text în vorbire",
+  "settingAnnouncementsTtsEngineDescription": "Entitatea text în vorbire din Home Assistant care rostește anunțurile.",
+  "settingAnnouncementsTtsLanguageTitle": "Limbă",
+  "settingAnnouncementsTtsLanguageDescription": "Limba în care sunt rostite anunțurile.",
+  "settingAnnouncementsTtsVoiceTitle": "Voce",
+  "settingAnnouncementsTtsVoiceDescription": "Vocea care rostește anunțurile.",
+  "esphomeTtsFirst": "Primul disponibil",
+  "esphomeTtsDefault": "Implicit",
+  "settingAnnouncementsChimeTitle": "Semnal sonor înainte",
+  "settingAnnouncementsChimeDescription": "Redă un semnal sonor înaintea anunțului.",
+  "settingAnnouncementsChimeFileTitle": "Semnalul sonor",
+  "settingAnnouncementsChimeFileDescription": "Se redă la fel de tare ca anunțul.",
+  "esphomeAnnouncements": "Anunțuri",
+  "esphomeAnnouncementsHelp": "Anunțuri vocale din Home Assistant",
+  "esphomeChime": "Semnal sonor",
+  "esphomeTtsUnavailable": "Home Assistant nu a putut fi accesat",
+  "esphomeTtsNoVoices": "Nicio voce de ales"
+}

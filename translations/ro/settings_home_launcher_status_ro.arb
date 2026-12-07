@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "kioskHomeScreen": "Ecran principal",
+  "kioskCheckingDevice": "Se verifică dispozitivul...",
+  "kioskFireOs": "Fire OS nu permite înlocuirea lansatorului său.",
+  "kioskUnsupported": "Acest dispozitiv nu permite schimbarea ecranului principal.",
+  "kioskRecovered": "Dezactivat automat după porniri eșuate repetate; lansatorul anterior a fost restabilit. Reactivați comutatorul pentru a încerca din nou.",
+  "kioskHeld": "Kiosk Satellite este ecranul principal. Chioșcul pornește la boot și fiecare apăsare pe Acasă revine la el.",
+  "kioskDisabled": "Nu este ecranul principal. Activați „Funcționare ca ecran principal” mai sus.",
+  "kioskWaiting": "Încă nu este ecranul principal curent: dispozitivul așteaptă o confirmare.",
+  "kioskOpenHomeSettings": "Deschideți setările ecranului principal",
+  "kioskSetDefault": "Setați ca implicit",
+  "kioskActive": "Activ",
+  "kioskNotHome": "Nu este ecranul principal.",
+  "kioskWaitingRemote": "Se așteaptă o confirmare pe dispozitiv: dialogul de sistem sau setările ecranului principal se deschid acolo.",
+  "kioskSetDevice": "Setați pe dispozitiv"
+}

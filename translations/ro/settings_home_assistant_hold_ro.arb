@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "settingHaHoldModeTitle": "Modul de menținere",
+  "settingHaHoldModeDescription": "Menține vizualizarea curentă pe ecran: economizorul de ecran, rotația vizualizărilor tabloului de bord și temporizatorul de revenire la pagina principală sunt în pauză până la dezactivare.",
+  "settingHaHoldReleaseMinutesTitle": "Încheierea automată a menținerii după",
+  "settingHaHoldReleaseMinutesDescription": "Dezactivează singur modul de menținere după timpul setat. Setați 0 pentru a menține până la dezactivarea manuală.",
+  "haHoldHint": "Fixarea vizualizării curente, eliberare automată, element de meniu",
+  "haNever": "Niciodată",
+  "haMinutes": "{minutes} min",
+  "haHours": "{hours} h",
+  "haHoursMinutes": "{hours} h {minutes} min"
+}

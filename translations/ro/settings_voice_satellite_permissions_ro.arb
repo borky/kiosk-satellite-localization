@@ -1,0 +1,14 @@
+{
+  "@@locale": "ro",
+  "voiceMicHeld": "Detectarea cuvântului de activare vă poate auzi.",
+  "voiceMicBlocked": "Blocată. Android nu va mai întreba, așa că permiteți-o în setările aplicației.",
+  "voiceMicMissing": "Fără aceasta, nimic nu ascultă cuvântul de activare.",
+  "voiceForegroundHeld": "Kiosk Satellite poate trece în față când vă aude.",
+  "voiceForegroundMissing": "Fără aceasta, cuvântul de activare este auzit, dar nu se întâmplă nimic.",
+  "voiceNotificationHeld": "Notificarea permanentă care permite ascultarea în fundal.",
+  "voiceNotificationMissing": "Necesară pentru ca ascultarea în fundal să funcționeze fiabil.",
+  "voiceBatteryHeld": "Android va lăsa ascultătorul să ruleze.",
+  "voiceBatteryMissing": "Fără aceasta, ascultătorul este oprit după câteva ore.",
+  "voicePermissionDirections": "Acordați-le pe dispozitivul propriu-zis: glisați de la marginea din stânga → Setări → Voice Satellite → Permisiuni de sistem necesare.",
+  "voicePermissionsSearch": "Microfonul și celelalte permisiuni de care are nevoie detectarea cuvântului de activare."
+}

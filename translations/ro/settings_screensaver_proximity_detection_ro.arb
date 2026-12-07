@@ -1,0 +1,14 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverDismissOnProximityTitle": "Închidere la proximitate",
+  "settingScreensaverDismissOnProximityDescription": "Urmărește senzorul de proximitate cât timp economizorul de ecran este activ și trezește ecranul când ceva se apropie de dispozitiv. Un dispozitiv care are doar senzori pentru apeluri („palm”, „touch”) nu va funcționa.",
+  "settingScreensaverDismissOnProximityScreenOffOnlyTitle": "Doar când ecranul este oprit",
+  "settingScreensaverDismissOnProximityScreenOffOnlyDescription": "Păstrează economizorul de ecran vizibil când ceva se apropie cât timp ecranul este pornit. După oprirea ecranului, detectarea trezește tabloul de bord. Atingerea închide în continuare economizorul de ecran.",
+  "settingScreensaverPostponeOnProximityTitle": "Amânarea economizorului de ecran la proximitate",
+  "settingScreensaverPostponeOnProximityDescription": "Întârzie pornirea economizorului de ecran cât timp ceva se află aproape de senzor.",
+  "screensaverDetectionProximityPage": "Detectarea proximității",
+  "screensaverDetectionProximityHint": "Închiderea sau amânarea economizorului de ecran cu senzorul de proximitate",
+  "screensaverDetectionNoProximity": "Indisponibil pe acest dispozitiv: nu are senzor de proximitate.",
+  "screensaverDetectionSensor": "Senzor",
+  "screensaverDetectionSensorHelp": "Ce raportează dispozitivul ca senzor de proximitate. Un senzor pentru apeluri numit „palm” sau „touch” nu va funcționa."
+}

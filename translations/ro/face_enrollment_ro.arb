@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "faceEnrollTitle": "Se înregistrează {name}",
+  "faceEnrollStepOf": "Pasul {step} din {total}",
+  "faceEnrollStepLook": "Priviți ecranul",
+  "faceEnrollStepSideA": "Întoarceți puțin capul într-o parte",
+  "faceEnrollStepSideB": "Acum puțin în cealaltă parte",
+  "faceEnrollStepFar": "Faceți un pas înapoi",
+  "faceEnrollHintNoFace": "Nicio față în cadru",
+  "faceEnrollHintSeveral": "În cadru trebuie să fie o singură persoană",
+  "faceEnrollHintCloser": "Apropiați-vă puțin",
+  "faceEnrollHintFarther": "Mai faceți un pas înapoi",
+  "faceEnrollHintTurnMore": "Întoarceți-vă puțin mai mult",
+  "faceEnrollHintTurnLess": "Întoarceți-vă puțin înapoi",
+  "faceEnrollHintOtherSide": "Acum în cealaltă parte",
+  "faceEnrollHintDark": "Prea întuneric pentru a vă vedea fața",
+  "faceEnrollHintOtherFace": "Aceasta este o altă față",
+  "faceEnrollSaved": "Față înregistrată pentru {name}",
+  "faceEnrollSavedPartly": "O parte a feței a fost înregistrată. Înregistrați din nou pentru a finaliza.",
+  "faceEnrollTooShort": "Fața nu a fost văzută suficient de mult timp. Nu s-a salvat nimic.",
+  "faceEnrollUnavailable": "Recunoașterea facială necesită Ground Control cu Vision Match și recunoașterea facială activate.",
+  "faceEnrollLost": "Conexiunea cu Ground Control s-a pierdut. Nu s-a salvat nimic."
+}

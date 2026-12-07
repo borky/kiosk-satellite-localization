@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "logsWebConsole": "Consolă web",
+  "logsDock": "Fixați peste pagina activă",
+  "logsNoOutput": "Încă nu există ieșire în consolă",
+  "logsShareSubject": "Jurnal de consolă Kiosk Satellite",
+  "logsInput": "Rulați JavaScript în pagină",
+  "logsInputHistory": "Rulați JavaScript în pagină (Enter pentru a rula, Sus/Jos pentru istoric)",
+  "logsRun": "Rulați",
+  "logsEvaluationFailed": "evaluarea a eșuat",
+  "logsDeviceUnreachable": "dispozitiv inaccesibil"
+}

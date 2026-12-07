@@ -1,0 +1,8 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverUrlImageDescription": "O adresă de imagine pe care dispozitivul o descarcă din nou pentru fiecare imagine.",
+  "settingScreensaverUrlIntervalDescription": "Cât timp se afișează fiecare fotografie înainte de următoarea descărcare.",
+  "screensaverMediaUrlPage": "Economizorul de ecran „URL imagine”",
+  "screensaverMediaUrlPageHint": "URL, durată, tranziție, metadate",
+  "screensaverMediaUrlMetadata": "Metadate „URL imagine”"
+}

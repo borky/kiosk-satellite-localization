@@ -1,0 +1,22 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverDismissOnPersonTitle": "Închidere la detectarea unei persoane",
+  "settingScreensaverDismissOnPersonDescription": "Citește senzorul de persoane al dispozitivului cât timp economizorul de ecran este activ și trezește ecranul când cineva se află în fața lui. Necesită permisiunea „Acces la jurnale” de mai jos.",
+  "settingScreensaverDismissOnPersonScreenOffOnlyTitle": "Doar când ecranul este oprit",
+  "settingScreensaverDismissOnPersonScreenOffOnlyDescription": "Păstrează economizorul de ecran vizibil când sosește cineva cât timp ecranul este pornit. După oprirea ecranului, detectarea trezește tabloul de bord. Atingerea închide în continuare economizorul de ecran.",
+  "settingScreensaverPostponeOnPersonTitle": "Amânarea economizorului de ecran la detectarea unei persoane",
+  "settingScreensaverPostponeOnPersonDescription": "Întârzie pornirea economizorului de ecran cât timp cineva se află în fața dispozitivului.",
+  "screensaverDetectionPersonPage": "Detectarea persoanelor",
+  "screensaverDetectionPersonHint": "Închiderea sau amânarea economizorului de ecran cu senzorul de persoane al dispozitivului",
+  "screensaverDetectionOccupancy": "Ocupare",
+  "screensaverDetectionStatusUnavailable": "Stare indisponibilă.",
+  "screensaverDetectionOff": "Dezactivat.",
+  "screensaverDetectionStarting": "Se pornește...",
+  "screensaverDetectionWaiting": "Se așteaptă primul semnal. Senzorul raportează la fiecare 30 de secunde cât timp cineva este în cadru.",
+  "screensaverDetectionLastHeartbeat": "Ultimul semnal {ago}.",
+  "screensaverDetectionSecondsAgo": "acum {count} s",
+  "screensaverDetectionMinutesAgo": "acum {count} min",
+  "screensaverDetectionHoursAgo": "acum {count} h",
+  "screensaverDetectionDetected": "Detectat",
+  "screensaverDetectionClear": "Liber"
+}

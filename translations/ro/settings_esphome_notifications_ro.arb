@@ -1,0 +1,19 @@
+{
+  "@@locale": "ro",
+  "settingNotificationsTransparencyTitle": "Transparență",
+  "settingNotificationsTransparencyDescription": "Lasă ecranul din spate să se vadă prin cardurile de notificare. Textul și pictogramele rămân opace.",
+  "settingNotificationsBlurTitle": "Estomparea fundalului",
+  "settingNotificationsBlurDescription": "Estompează ce se vede printr-un card de notificare transparent. Notă: estomparea nu poate fi aplicată peste suprafața tabloului de bord Home Assistant.",
+  "settingNotificationsChimeFileTitle": "Sunet de notificare",
+  "settingNotificationsChimeFileDescription": "Fișierele de sunet se citesc din dosarul Android/data/me.jxl.kiosk_satellite/files/sounds de pe dispozitiv, accesibil și din „Manager de fișiere”.",
+  "settingNotificationsVolumeTitle": "Volumul notificărilor",
+  "settingNotificationsVolumeDescription": "Cât de tare se redă sunetul de notificare, separat de volumele media și ale asistentului.",
+  "esphomeNotifications": "Notificări",
+  "esphomeNotificationsHelp": "Transparență, estompare, sunet de notificare, notificare de test",
+  "esphomeAppearance": "Aspect",
+  "esphomeSound": "Sunet",
+  "esphomeNotificationTest": "Notificare de test",
+  "esphomeNotificationHelp": "Notificările sunt trimise din Home Assistant cu acțiunea {action}. „Testați” afișează una peste tabloul de bord.",
+  "esphomeNotificationBody": "Așa arată și sună o notificare din Home Assistant.",
+  "esphomeNotificationSearch": "Acțiunea Home Assistant care trimite notificări și un buton pentru a afișa una."
+}

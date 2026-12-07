@@ -1,0 +1,23 @@
+{
+  "@@locale": "ro",
+  "esphomeIdentityBthome": "Senzor BTHome",
+  "esphomeIdentityXiaomi": "Senzor Xiaomi",
+  "esphomeIdentityQingping": "Senzor Qingping",
+  "esphomeIdentityGoogleNest": "Dispozitiv Google/Nest",
+  "esphomeIdentityEddystone": "Baliză Eddystone",
+  "esphomeIdentityGoogleFastPair": "Dispozitiv Google Fast Pair",
+  "esphomeIdentityAppleFindMy": "Dispozitiv Apple Find My",
+  "esphomeIdentityExposure": "Notificare de expunere (telefon)",
+  "esphomeIdentityAugustYale": "Încuietoare August/Yale",
+  "esphomeIdentityAmazon": "Dispozitiv Amazon",
+  "esphomeIdentityTile": "Tracker Tile",
+  "esphomeIdentityInput": "Dispozitiv de intrare (telecomandă/tastatură)",
+  "esphomeIdentityHeartRate": "Senzor de puls",
+  "esphomeIdentityEnvironmental": "Senzor de mediu",
+  "esphomeIdentityApple": "Dispozitiv Apple",
+  "esphomeIdentityWindows": "PC Windows",
+  "esphomeIdentitySamsung": "Dispozitiv Samsung",
+  "esphomeIdentityGoogle": "Dispozitiv Google",
+  "esphomeIdentityUnknown": "Dispozitiv necunoscut",
+  "esphomeIdentityVendor": "Dispozitiv {vendor}"
+}

@@ -1,0 +1,7 @@
+{
+  "@@locale": "ro",
+  "settingsSearchHint": "Căutați în setări",
+  "settingsSearchClear": "Ștergeți căutarea",
+  "settingsSearchResults": "Rezultatele căutării",
+  "settingsSearchEmpty": "Nicio setare nu corespunde cu „{query}”."
+}

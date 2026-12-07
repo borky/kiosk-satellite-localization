@@ -1,0 +1,20 @@
+{
+  "@@locale": "ro",
+  "settingSendspinFullscreenTitle": "„Redare în curs” în locul economizorului de ecran",
+  "settingSendspinFullscreenDescription": "Cât timp se redă muzică, economizorul de ecran devine o vizualizare „Redare în curs” pe tot ecranul, cu coperta albumului. Fără nimic în redare, rulează economizorul de ecran obișnuit.",
+  "settingSendspinFullscreenSplitTitle": "Afișare alături de economizorul de ecran",
+  "settingSendspinFullscreenSplitDescription": "Păstrează economizorul de ecran vizibil lângă „Redare în curs”. Pe ecranele în modul portret, economizorul de ecran se afișează deasupra playerului. Ecranele mici păstrează playerul pe tot ecranul.",
+  "settingSendspinFullscreenPhotoFillTitle": "Umplerea ecranului",
+  "settingSendspinFullscreenPhotoFillDescription": "Înlocuiește umplerea fotografiilor cât timp economizorul de ecran împarte afișajul cu „Redare în curs”. „Implicit” folosește setarea proprie a fiecărui economizor. „Dezactivat” păstrează fotografia întreagă între benzi negre. „Inteligent” mărește fotografiile cu formă apropiată de cea a ecranului, încadrându-le pe celelalte peste un fundal estompat. „Întotdeauna” mărește toate fotografiile, tăind ce nu încape.",
+  "settingSendspinFullscreenOverrideBrightnessTitle": "Înlocuirea luminozității economizorului de ecran",
+  "settingSendspinFullscreenOverrideBrightnessDescription": "Folosește luminozitatea normală a ecranului în locul celei a economizorului cât timp „Redare în curs” este afișată alături de un economizor de ecran. Înlocuiește și luminozitatea programată a economizorului.",
+  "mediaScreensaverHeading": "Economizor de ecran",
+  "mediaDefaultFill": "Implicit",
+  "mediaFillOff": "Dezactivat",
+  "mediaFillSmart": "Inteligent",
+  "mediaFillAlways": "Întotdeauna",
+  "settingSendspinFullscreenSplitHideArtTitle": "Ascunderea copertei albumului",
+  "settingSendspinFullscreenSplitHideArtDescription": "Afișează doar detaliile piesei și comenzile cât timp „Redare în curs” este afișată alături de un economizor de ecran.",
+  "settingSendspinFullscreenSplitHideLyricsTitle": "Ascunderea versurilor",
+  "settingSendspinFullscreenSplitHideLyricsDescription": "Elimină butonul de versuri și versurile cât timp „Redare în curs” este afișată alături de un economizor de ecran."
+}

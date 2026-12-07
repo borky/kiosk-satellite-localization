@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "settingVoiceShowCommandTitle": "Afișarea comenzii rostite",
+  "settingVoiceShowCommandDescription": "Comanda dumneavoastră deasupra răspunsului.",
+  "settingVoiceShowAnswerTitle": "Afișarea răspunsului",
+  "settingVoiceShowAnswerDescription": "Răspunsul pe măsură ce este rostit.",
+  "settingVoiceShowToolsTitle": "Afișarea utilizării instrumentelor",
+  "settingVoiceShowToolsDescription": "Un rând pentru fiecare acțiune făcută de asistent.",
+  "settingVoiceHideSentimentTagsTitle": "Ascunderea etichetelor de emoție",
+  "settingVoiceHideSentimentTagsDescription": "Omite etichete precum [happy] pe care le adaugă unii asistenți.",
+  "settingVoiceAnswerLingerTitle": "Durata afișării răspunsului",
+  "settingVoiceAnswerLingerDescription": "După ce răspunsul este rostit.",
+  "settingVoiceResultsLingerTitle": "Durata afișării rezultatelor",
+  "settingVoiceResultsLingerDescription": "Imagini, vremea și alte rezultate. 0 le păstrează până când le închideți.",
+  "settingVoiceAnnouncementLingerTitle": "Durata anunțului",
+  "settingVoiceAnnouncementLingerDescription": "După ce un anunț este rostit."
+}

@@ -1,0 +1,12 @@
+{
+  "@@locale": "ro",
+  "voiceDisconnected": "Home Assistant nu este conectat",
+  "voiceValidate": "Validați mai întâi conexiunea în setările „Home Assistant”.",
+  "voiceChecking": "Se verifică Voice Satellite…",
+  "voiceMissing": "Voice Satellite nu este instalat în Home Assistant",
+  "voiceInstallHelp": "Voice Satellite transformă acest chioșc într-un asistent vocal complet, controlat doar prin voce, pentru Home Assistant: detectarea cuvântului de activare, conversații, temporizatoare și anunțuri, direct pe tabloul de bord.\n\nEste disponibil în depozitul implicit HACS. Instalați-l pe instanța Home Assistant, apoi reveniți aici.",
+  "voiceLearnMore": "Aflați mai multe despre ",
+  "voiceGithub": "Voice Satellite pe GitHub",
+  "voiceHacs": "Deschideți depozitul HACS",
+  "voiceLoading": "Se încarcă comenzile Voice Satellite…"
+}

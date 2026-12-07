@@ -1,0 +1,17 @@
+{
+  "@@locale": "ro",
+  "settingScreensaverDismissOnMotionTitle": "Închidere la mișcare",
+  "settingScreensaverDismissOnMotionDescription": "Urmărește camera cât timp economizorul de ecran este activ și trezește ecranul când se apropie cineva. Camera rulează doar în timpul economizorului de ecran.",
+  "settingScreensaverDismissOnMotionScreenOffOnlyTitle": "Doar când ecranul este oprit",
+  "settingScreensaverDismissOnMotionScreenOffOnlyDescription": "Păstrează economizorul de ecran vizibil când este detectată mișcare cât timp ecranul este pornit. După oprirea ecranului, detectarea trezește tabloul de bord. Atingerea închide în continuare economizorul de ecran.",
+  "settingScreensaverPostponeOnMotionTitle": "Amânarea economizorului de ecran la mișcare",
+  "settingScreensaverPostponeOnMotionDescription": "Întârzie pornirea economizorului de ecran când este detectată mișcare. AVERTISMENT: Menține camera pornită permanent.",
+  "screensaverDetectionMotionPage": "Detectarea mișcării",
+  "screensaverDetectionMotionHint": "Închiderea sau amânarea economizorului de ecran la mișcare",
+  "screensaverDetectionMotionTuning": "Detectarea mișcării se ajustează în setările „Cameră”.",
+  "settingMotionUseEntityTitle": "Folosirea unei entități Home Assistant",
+  "settingMotionUseEntityDescription": "Detectează mișcarea cu un senzor Home Assistant în locul camerei.",
+  "settingMotionEntityTitle": "Entitatea senzorului de mișcare",
+  "settingMotionEntityDescription": "Senzorul de ocupare, mișcare sau prezență din Home Assistant care trebuie urmărit.",
+  "screensaverDetectionExternalMotionHeading": "Senzor de mișcare extern"
+}

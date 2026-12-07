@@ -1,0 +1,16 @@
+{
+  "@@locale": "ro",
+  "settingDisableCacheTitle": "Dezactivarea cache-ului",
+  "settingDisableCacheDescription": "Preia mereu din rețea și elimină datele paginii din cache la încărcare, astfel încât un tablou de bord republicat să apară mereu actualizat. Lent; tratați-l ca pe un ajutor pentru dezvoltare.",
+  "settingAllowMixedContentTitle": "Permiterea conținutului mixt",
+  "settingAllowMixedContentDescription": "Permite paginilor HTTPS să încarce resurse HTTP nesecurizate. Util când un tablou de bord https:// din Home Assistant include conținut http:// amestecat.",
+  "settingIgnoreSslErrorsTitle": "Ignorarea erorilor SSL",
+  "settingIgnoreSslErrorsDescription": "Acceptă certificate neîncrezute sau autosemnate. Folosiți doar în propria rețea, deoarece dezactivează verificarea certificatelor.",
+  "settingBrowserUserAgentTitle": "User agent personalizat",
+  "settingBrowserUserAgentDescription": "Trimis site-urilor în locul user agent-ului implicit. Lăsați gol pentru a folosi valoarea implicită.",
+  "webGeolocationSection": "Geolocalizare HTML5",
+  "settingWebGeolocationTitle": "Activarea accesului la geolocalizare",
+  "settingWebGeolocationDescription": "Permite paginilor să citească locația dispozitivului, de exemplu pentru un radar meteo sau o hartă. Doar paginile încărcate prin HTTPS o pot cere.",
+  "webGeolocationPermissionHeld": "Paginile pot citi locația dispozitivului.",
+  "webGeolocationPermissionMissing": "Fără aceasta, paginile nu pot citi locația dispozitivului."
+}
